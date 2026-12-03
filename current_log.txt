@@ -1,0 +1,693 @@
+2026-12-03T10:39:20.221Z DATA SkyDriveBuildFlavor[main] Sweeping context does nothing in main build flavor 
+2026-12-03T10:39:20.542Z DATA RampManager Initialize ramps called with 367 ramps, 7 device level experiments, ecsConfigTags:  
+2026-12-03T10:39:20.829Z DATA com.microsoft.skydrive.SkyDriveApplication initializeRampSettings complete with proof = 500 
+2026-12-03T10:39:20.831Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T10:39:20.833Z DATA OneDSUtils PrivacyGuard is not enabled 
+2026-12-03T10:39:20.833Z DATA OneDSUtils Sanitizer enabled: true 
+2026-12-03T10:39:20.838Z DATA OneDSCacheClear OneDS cache clearance is not needed or disabled by ramp 
+2026-12-03T10:39:20.847Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T10:39:20.885Z DATA com.microsoft.odsp.c0 Ramps updated from ECS with config Ids: P-X-1739917-2-13,P-X-1721673-2-9,P-X-1721686-1-15,P-X-1755518-2-13,P-X-1733176-2-19,P-X-1733285-2-21,P-X-1755517-2-11,P-X-1648312-2-15,P-X-1642189-2-17,P-X-1648310-1-9,P-X-1642188-1-11,P-X-1733286-1-11,P-X-1655899-1-9,P-X-1630726-1-17,P-X-1663977-2-17,P-X-1663958-2-13,P-X-1733177-1-11,P-X-1655136-2-15,P-X-1655134-1-9,P-X-1639829-1-17,P-X-1525914-2-9,P-X-1581884-2-15,P-X-1565046-2-19,P-X-1581888-1-15,P-X-1628474-1-9,P-X-1572207-1-21,P-X-1565047-3-23,P-X-1572204-2-21,P-X-1436762-2-21,P-X-1423885-2-13,P-X-117895-3-8,P-X-1451741-1-13,P-X-1468383-2-6,P-X-1460779-1-5,P-X-1238051-2-11,P-X-1259385-1-15,P-X-1259386-1-13,P-X-1222816-2-21,P-X-1231093-2-17,P-X-1233407-2-11,P-X-1206111-2-16,P-X-1223875-2-25,P-X-1169916-2-11,P-X-1125913-2-19,P-X-1045952-2-17,P-X-1146526-2-7,P-X-1134108-2-9,P-X-1119288-1-11,P-X-1130789-2-7,P-X-1053341-2-5,P-E-1815422-C1-6,P-E-2104869-C1-6,P-E-2104861-T2-8,P-E-2088363-T3-8,P-E-1925621-2-9,P-E-1900257-T3-6,P-E-1906442-2-9,P-E-1894855-2-8,P-E-1898569-C1-7,P-E-1894849-2-8,P-E-1829780-C1-10,P-E-1854661-2-11,P-E-1854659-2-10,P-E-1854937-T2-6,P-E-1858395-C1-7,P-E-1854934-T2-7,P-E-1843995-2-10,P-E-1829896-T2-7,P-E-1843990-T2-9,P-E-1829768-2-13,P-E-1834580-C1-8,P-E-1834570-2-8,P-E-1830812-T2-8,P-E-1830867-C1-6,P-E-1834573-C1-7,P-E-1834557-2-7,P-E-1826486-2-10,P-E-1808379-2-10,P-E-1812967-2-10,P-E-1828889-2-12,P-E-1807613-2-10,P-E-1828883-C1-6,P-E-1812963-2-9,P-E-1825057-2-9,P-E-1824336-2-10,P-E-1813450-C1-8,P-E-1794613-C1-8,P-E-1789397-C1-5,P-E-1755882-T2-6,P-E-1089456-A3-3,P-E-1058744-C1-5,P-E-1055178-C1-4,P-E-1037212-A1-3,P-E-1036373-C1-6,P-E-1045064-A1-3,P-E-1036377-T2-6,P-E-1015527-3-10,P-E-1007363-3-6,P-E-81629-A1-4,P-E-88162-T2-8,P-E-70567-A1-4,P-E-81628-C1-4,P-E-73542-A2-11,P-E-73962-A2-3,P-E-63863-A3-6,P-E-39342-T2-9,P-E-61170-A1-4,P-E-60907-A3-13,P-E-60908-A1-8,P-E-54519-2-6,P-E-49225-C1-4,P-E-48510-C1-5,P-E-46988-C1-3,P-E-43242-C1-6,P-E-38638-C1-3,P-E-37635-C1-4,P-E-26698-2-7,P-E-26646-2-5,P-E-25301-C1-6,P-E-24859-2-3,P-E-24979-C1-5,P-E-22703-C1-4,P-E-23106-C1-5,P-E-22553-2-5,P-E-20764-2-4,P-R-2085205-1-6,P-R-2076692-2-2,P-R-2075321-1-9,P-R-2063785-1-3,P-R-2063791-1-3,P-R-2064743-C1-1,P-R-2064741-2-1,P-R-2055515-1-7,P-R-2048002-2-2,P-R-2008570-2-2,P-R-2008569-2-2,P-R-2008544-2-2,P-R-2004639-1-9,P-R-1900260-1-7,P-R-1917204-1-8,P-R-1937742-1-6,P-R-1925139-1-9,P-R-1929048-1-7,P-R-1917181-1-9,P-R-1924955-1-7,P-R-1915852-1-6,P-R-1914044-1-6,P-R-1912395-2-2,P-R-1912373-2-2,P-R-1908366-1-7,P-R-1898590-1-10,P-R-1906619-1-7,P-R-1904628-1-6,P-R-1888298-1-8,P-R-1895496-1-8,P-R-1887598-1-10,P-R-1888297-1-9,P-R-1884917-1-6,P-R-1882066-1-8,P-R-1881122-1-7,P-R-1880912-1-6,P-R-1871470-1-6,P-R-1867142-1-8,P-R-1875027-2-2,P-R-1874962-1-7,P-R-1873155-1-7,P-R-1873149-2-2,P-R-1872130-2-1,P-R-1871344-1-9,P-R-1871073-1-6,P-R-1866431-1-7,P-R-1865161-2-2,P-R-1865039-1-8,P-R-1860422-1-9,P-R-1860085-2-2,P-R-1855571-1-8,P-R-1856064-1-6,P-R-1853129-1-8,P-R-1850346-1-6,P-R-1848281-1-9,P-R-1847155-1-7,P-R-1847153-1-7,P-R-1846537-1-7,P-R-1846023-1-7,P-R-1840805-1-9,P-R-1839813-1-8,P-R-1833942-1-8,P-R-1833937-1-8,P-R-1835043-1-7,P-R-1834181-1-7,P-R-1833621-1-7,P-R-1831163-1-7,P-R-1828693-1-8,P-R-1827562-1-8,P-R-1826860-1-7,P-R-1825873-1-6,P-R-1825878-1-7,P-R-1822163-1-6,P-R-1820318-1-2,P-R-1820419-1-2,P-R-1820416-1-2,P-R-1820409-1-2,P-R-1820404-1-2,P-R-1820397-1-2,P-R-1820395-1-2,P-R-1820390-1-2,P-R-1820373-1-2,P-R-1820330-1-2,P-R-1820329-1-2,P-R-1820327-2-1,P-R-1820319-1-2,P-R-1820317-1-2,P-R-1820316-1-2,P-R-1820312-1-2,P-R-1820310-1-2,P-R-1820308-1-2,P-R-1820294-2-2,P-R-1819441-2-1,P-R-1819437-1-2,P-R-1819029-1-6,P-R-1817988-1-7,P-R-1818917-1-6,P-R-1817818-1-6,P-R-1817560-1-7,P-R-1816422-1-7,P-R-1816326-1-7,P-R-1815761-1-9,P-R-1815581-1-6,P-R-1814606-1-5,P-R-1812805-1-7,P-R-1813663-1-5,P-R-1812503-1-5,P-R-1812497-1-5,P-R-1812495-1-10,P-R-1812287-1-5,P-R-1810125-1-6,P-R-1809881-1-8,P-R-1807836-1-9,P-R-1807330-1-6,P-R-1790625-1-6,P-R-1800335-1-6,P-R-1800693-1-6,P-R-1798685-1-7,P-R-1796502-1-7,P-R-1796364-1-6,P-R-1794554-1-8,P-R-1790391-1-6,P-R-1790526-1-6,P-R-1785185-1-7,P-R-1778554-1-5,P-R-1786724-1-4,P-R-1786722-1-6,P-R-1781276-1-8,P-R-1781467-1-7,P-R-1780874-1-6,P-R-1777972-1-6,P-R-1777479-1-7,P-R-1773920-1-8,P-R-1776729-1-9,P-R-1772151-1-4,P-R-1776420-1-5,P-R-1774729-1-8,P-R-1774579-1-6,P-R-1774655-1-6,P-R-1774580-1-6,P-R-1773051-1-5,P-R-1771764-1-6,P-R-1771128-1-6,P-R-1770470-1-8,P-R-1769554-1-7,P-R-1766240-1-7,P-R-1765789-1-7,P-R-1764042-1-5,P-R-1764039-1-5,P-R-1764606-1-8,P-R-1764415-1-5,P-R-1764314-1-6,P-R-1762588-1-6,P-R-1761940-1-6,P-R-1762374-2-17,P-R-1761888-1-7,P-R-1761926-1-7,P-R-1756705-1-5,P-R-1756699-1-5,P-R-1755565-1-6,P-R-1751825-1-6,P-R-1749334-1-4,P-R-1738388-1-6,P-R-1625060-1-8,P-R-1735188-1-9,P-R-1734447-1-6,P-R-1732820-1-6,P-R-1726750-1-7,P-R-1724655-1-9,P-R-1721825-1-12,P-R-1721242-1-5,P-R-1713396-1-8,P-R-1711519-1-8,P-R-1709204-1-7,P-R-1704307-1-9,P-R-1691266-1-8,P-R-1692747-1-5,P-R-1678948-1-8,P-R-1644699-1-7,P-R-1655395-1-9,P-R-1654520-1-6,P-R-1651024-1-6,P-R-1650850-1-8,P-R-1644153-1-5,P-R-1641351-1-6,P-R-1638620-1-6,P-R-1635589-1-5,P-R-1632082-1-6,P-R-1633248-1-7,P-R-1631210-1-6,P-R-1631165-1-3,P-R-1630748-1-10,P-R-1623018-1-3,P-R-1626234-1-7,P-R-1625959-1-7,P-R-1621559-1-7,P-R-1619105-1-7,P-R-1620265-1-8,P-R-1619750-1-7,P-R-1615580-1-5,P-R-1609419-1-9,P-R-1608964-1-11,P-R-1607159-1-7,P-R-1605050-1-9,P-R-1603346-1-9,P-R-1602907-1-6,P-R-1597243-1-8,P-R-1584258-1-6,P-R-1588048-1-5,P-R-1587268-1-7,P-R-1585709-1-11,P-R-1585482-1-6,P-R-1577526-1-7,P-R-1577006-1-6,P-R-1576454-1-7,P-R-1572590-1-7,P-R-1571618-1-7,P-R-1564199-1-9,P-R-1562100-1-6,P-R-1560597-1-5,P-R-1557234-1-5,P-R-1550628-1-7,P-R-1550017-1-7,P-R-1546288-1-9,P-R-1534803-1-5,P-R-1527529-1-5,P-R-1476305-1-3,P-R-1471347-1-11,P-R-1467124-1-7,P-R-1466814-1-10,P-R-1464052-1-8,P-R-1433526-1-8,P-R-1448276-1-5,P-R-1464233-1-6,P-R-1448282-1-7,P-R-1439399-1-12,P-R-1438684-1-7,P-R-1437414-1-7,P-R-1425826-1-6,P-R-1415791-1-6,P-R-1380514-1-7,P-R-1301308-1-12,P-R-1293722-1-9,P-R-1290782-1-11,P-R-1265983-1-12,P-R-1288714-1-7,P-R-1279499-1-4,P-R-1276762-1-3,P-R-1272534-1-8,P-R-1271671-1-8,P-R-1269005-1-8,P-R-1265489-2-8,P-R-1265490-2-10,P-R-1263795-1-5,P-R-1263833-1-3,P-R-1262774-1-1,P-R-1259198-1-6,P-R-1259154-1-10,P-R-1259062-1-5,P-R-1259064-1-10,P-R-1255521-1-2,P-R-1255308-1-7,P-R-1253045-1-5,P-R-1253047-1-6,P-R-1252688-1-9,P-R-1249459-1-5,P-R-1248984-2-8,P-R-1247034-1-3,P-R-1245594-2-4,P-R-1244044-1-5,P-R-1243744-1-9,P-R-1240900-2-7,P-R-1240173-1-6,P-R-1240174-1-5,P-R-1239405-1-3,P-R-1232716-2-7,P-R-1231815-2-5,P-R-1229590-1-6,P-R-1229585-1-6,P-R-1229767-1-2,P-R-1229555-1-4,P-R-1227719-1-7,P-R-1226347-1-6,P-R-1226190-1-7,P-R-1224351-1-4,P-R-1186993-1-3,P-R-1174335-1-7,P-R-1176093-2-3,P-R-1174180-1-5,P-R-1166445-1-6,P-R-1159554-1-7,P-R-1159558-1-7,P-R-1159555-1-7,P-R-1159557-1-7,P-R-1159551-1-7,P-R-1159553-1-7,P-R-1152144-1-3,P-R-1145365-1-7,P-R-1150175-1-7,P-R-1145367-1-5,P-R-1148458-1-6,P-R-1136526-1-5,P-R-1133453-1-7,P-R-1132368-1-6,P-R-1128449-1-11,P-R-1126285-1-6,P-R-1119315-1-5,P-R-1125790-1-3,P-R-1125133-1-8,P-R-1119534-2-8,P-R-1118042-1-4,P-R-1118041-1-5,P-R-1118096-1-7,P-R-1116003-1-5,P-R-1115996-1-7,P-R-1115799-1-5,P-R-1115798-1-6,P-R-1115796-1-6,P-R-1107926-1-7,P-R-89584-1-8,P-R-1098441-1-1,P-R-1096197-1-7,P-R-1094486-1-11,P-R-1091904-1-3,P-R-1084369-1-4,P-R-1084856-1-6,P-R-1082263-1-6,P-R-1081102-1-5,P-R-1080984-1-6,P-R-1081421-1-5,P-R-1081403-1-8,P-R-1078436-1-6,P-R-1076550-1-4,P-R-1074649-1-7,P-R-1073456-1-3,P-R-1067174-1-5,P-R-1069719-1-5,P-R-1069984-1-2,P-R-1067660-1-7,P-R-1066457-1-12,P-R-1064631-1-3,P-R-1064628-1-4,P-R-1064119-1-5,P-R-1064117-1-6,P-R-1063207-1-3,P-R-1062214-1-2,P-R-1061752-1-11,P-R-1059232-1-7,P-R-1058852-1-2,P-R-1055259-1-20,P-R-1056993-1-7,P-R-1056147-1-8,P-R-1056141-1-2,P-R-1055560-1-6,P-R-1053346-1-1,P-R-1050931-1-3,P-R-1048268-1-6,P-R-1047536-1-6,P-R-1046014-1-6,P-R-1045984-1-2,P-R-1037228-1-16,P-R-1040857-1-2,P-R-1040634-1-6,P-R-1038389-1-5,P-R-1028331-1-11,P-R-1035869-1-9,P-R-1034159-1-9,P-R-1030721-1-6,P-R-1027858-1-4,P-R-1026486-1-11,P-R-1026166-1-6,P-R-1024069-1-7,P-R-1021654-1-5,P-R-1021646-1-2,P-R-1019772-1-8,P-R-1019108-1-7,P-R-1017372-1-6,P-R-1017156-1-2,P-R-1015310-1-2,P-R-1015297-1-2,P-R-1015296-1-2,P-R-1013003-1-6,P-R-1011201-1-10,P-R-1007575-1-5,P-R-1006555-1-5,P-R-1005911-1-2,P-R-1005910-1-2,P-R-1004576-1-5,P-R-1002142-1-11,P-R-1003203-1-4,P-R-1003155-1-2,P-R-117800-1-6,P-R-116863-1-12,P-R-111688-1-7,P-R-110407-1-7,P-R-108081-1-8,P-R-99838-1-2,P-R-98119-1-2,P-R-97668-1-4,P-R-97244-1-2,P-R-96384-1-3,P-R-94175-1-6,P-R-90947-1-5,P-R-90616-1-2,P-R-89741-1-3,P-R-89266-1-2,P-R-89245-1-11,P-R-88175-1-5,P-R-87109-1-2,P-R-84485-1-2,P-R-84111-1-6,P-R-83815-1-3,P-R-82703-1-6,P-R-60453-1-16,P-R-81842-1-2,P-R-79708-1-3,P-R-79041-1-19,P-R-78704-1-7,P-R-78708-1-2,P-R-78703-1-2,P-R-78410-1-3,P-R-77649-1-3,P-R-73354-1-3,P-R-73353-1-2,P-R-72821-1-3,P-R-70129-1-4,P-R-65108-1-20,P-R-67117-2-17,P-R-65565-1-10,P-R-66972-1-2,P-R-66821-1-2,P-R-65561-1-4,P-R-65248-1-4,P-R-64127-1-4,P-R-63344-1-4,P-R-63038-1-3,P-R-62092-1-6,P-R-61513-1-8,P-R-53554-1-8,P-R-50238-1-2,P-R-49501-1-37,P-R-45578-1-2,P-R-42291-1-18,P-R-40260-1-2,P-R-28873-1-6,P-R-27968-1-5,P-R-27962-1-5,P-R-27511-1-12,P-D-2100983-1-2,P-D-2102025-1-3,P-D-2090931-1-3,P-D-2071034-1-5,P-D-2068729-1-5,P-D-2051773-1-3,P-D-2051776-1-3,P-D-2050762-1-8,P-D-2049362-1-4,P-D-1951713-1-6,P-D-1927653-1-3,P-D-1927655-1-3,P-D-1917842-1-3,P-D-1881814-1-3,P-D-1855641-1-2,P-D-1847649-1-2,P-D-1471208-1-1,P-D-118364-1-1,P-D-118363-1-1,P-D-18630-1-258,j50fg774:5030059,j1bij215:999069,0g32g101:998810,h6j6j131:993929,g1ef3317:992192,7g008568:983423,he64i817:983216,eghbc535:982984,i80bf488:982330,g1id4146:980750,adb8i678:980749,5b00e661:979973,a4j4e335:978825,6538f124:978824,9ci76907:971802,b8g49361:971801,614ci117:964099,b50c2592:918305,3532f552:918286,04h53527:866446,974ic454:855130,j01f7183:854616,62jbg802:836025,8ia48829:836007,dc297643:834385,842d6170:830191,h75gd552:802914,40g6d467:800551,8bea5948:703952,gfgi3310:702203,catherinetreatment2:700745,fb0c3691:675354,0faeg544:667399,d915b166:663956,d3eaj597:649497,493hf392:594802,6a342747:577373,cgcig280:576562,g6g11131:575511,7e087607:569794,ah3ah445:556880,926c1810:535331,ia68f145:530001,gaaje184:516949,pdfextractmergeexperimenttreatment:455883,hce74261:455257,h9d5f734:452048,8de28492:441371,bea58758:440257,d1jbf928:299322,pe1815422c1:1523169,pe2104869c1:1528655,pe21048612:1528651,pe20883633:1531357,pe19002573:1448454,pe1898569c1:1374229,pe18549372:1246091,pe1858395c1:1250197,pe18549342:1237448,pe18298962:1217659,pe18439902:1212326,pe18308122:1211058,pe1830867c1:1209609,pe1828883c1:1170348,pe1813450c1:1455136,pe1794613c1:1147795,pe1789397c1:1119885,pe17558822:1100242,pe1858400c1:1448148,pe18134592:1448145,pe18298942:1217850 
+2026-12-03T10:39:20.892Z DATA com.microsoft.odsp.c0 Removing cached ramps not found on the backend 
+2026-12-03T10:39:21.287Z DATA uo.f Oneauth AAD ramp state is set and locked to true for remainder of this session 
+2026-12-03T10:39:21.288Z DATA OneAuth Set configuration in SkyDriveApplication#attachBaseContext 
+2026-12-03T10:39:21.288Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libMicrosoft.AugLoop.Client.Jni.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libOneAuth.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libPdfControl.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libQt.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libandroidx.graphics.path.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libc++_shared.so in APK 
+2026-12-03T10:39:21.308Z DATA OneDriveCore Found library lib/arm64-v8a/libcore.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libdatastore_shared_counter.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libfmt.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libgoogle_breakpad.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libimage_processing_util_jni.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libmaesdk.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libmip_unified.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libmlkitcommonpipeline.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libpcre2-8.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libpdf_mip.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libpugixml.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/librhash.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libsqlite3.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libsurface_util_jni.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libtensorflowlite_jni_gms_client.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libvroom.so in APK 
+2026-12-03T10:39:21.309Z DATA OneDriveCore Found library lib/arm64-v8a/libxml2.so in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libcrypto.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libssl.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5Core.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5AndroidExtras.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5Network.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5Sql.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5Xml.so not found in APK 
+2026-12-03T10:39:21.396Z W OneDriveCore Library libQt5Concurrent.so not found in APK 
+2026-12-03T10:39:21.620Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpApplication (uses asio) (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpapplicationmanager.cpp:17) 
+2026-12-03T10:39:21.621Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface IApplication has been started (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:103) 
+2026-12-03T10:39:21.621Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Performing time-extensive initialization (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:100) 
+2026-12-03T10:39:21.621Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Setting max thread count to 16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:26) 
+2026-12-03T10:39:21.622Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpThreadPool with max thread count:  16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:28) 
+2026-12-03T10:39:21.622Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Initializing XPCryptographicHash using rhash with fileHashBufferSizeInKB= 0 (/Users/runner/work/1/s/CrossPlatform/Qt/cryptographic/xpcryptographichash.cpp:17) 
+2026-12-03T10:39:21.629Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening database  /data/user/0/com.microsoft.skydrive/files/QTMetadata.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5226) 
+2026-12-03T10:39:21.683Z V WifiAvailableJob Scheduling a WifiAvailableJob job. 
+2026-12-03T10:39:21.698Z DATA SingularEventTracker SingularEventTracker: stashed wasPersonalSignedIn=false 
+2026-12-03T10:39:21.715Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface ICU dlopen failed:  dlopen failed: library "libicu.so" not found (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/collation/sqlitetextcomparecollation.cpp:163) 
+2026-12-03T10:39:21.715Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T10:39:21.723Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Current DB version is  270 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5998) 
+2026-12-03T10:39:21.725Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Log the database file info (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:169) 
+2026-12-03T10:39:21.728Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db size: 1167360 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T10:39:21.729Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-wal size: 0 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T10:39:21.730Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-shm size: 32768 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T10:39:21.739Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T10:39:21.765Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T10:39:21.790Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T10:39:21.802Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface onAppLaunch: updates records:  0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/telemetry/fullsynceventtracker.cpp:42) 
+2026-12-03T10:39:21.804Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening offline database  /data/user/0/com.microsoft.skydrive/files/OfflineSelection.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlinedatabase.cpp:81) 
+2026-12-03T10:39:21.811Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T10:39:21.812Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface OfflineSelectionDatabaseStorage loading all explicit offline items from the metadata database (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlineselectiondatabasestorage.cpp:51) 
+2026-12-03T10:39:21.815Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:168) 
+2026-12-03T10:39:21.816Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:176) 
+2026-12-03T10:39:21.817Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Reset SP Lists Comments on Launch (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:146) 
+2026-12-03T10:39:21.819Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:152) 
+2026-12-03T10:39:21.820Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:162) 
+2026-12-03T10:39:21.821Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface cleanOrphanedCacheAsyncIfNecessary has the settings to run cleanup false (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/streamcache/streamcache.cpp:679) 
+2026-12-03T10:39:21.949Z DATA com.microsoft.skydrive.SkyDriveApplication onCreate - Importance: 125 [BACKGROUND INIT] 
+2026-12-03T10:39:21.953Z DATA OneAuth Init oneauth in SkyDriveApplication start - Skip adal secret key setup 
+2026-12-03T10:39:21.980Z DATA InstallReferrerProcessor processGooglePlayInstallReferrer exited early: install referrer ramp or oneauth ramps disabled or referrer already processed. 
+2026-12-03T10:39:21.986Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T10:39:21.991Z DATA RampManager getAllRampsState took 0ms 
+2026-12-03T10:39:21.992Z DATA PartnerAttributionProvider Provided account isn't a personal account 
+2026-12-03T10:39:21.993Z DATA XiaomiPreinstallUtils checkIsPreinstalled =  
+2026-12-03T10:39:21.993Z DATA uo.f InitOneAuthPreReqs 
+2026-12-03T10:39:21.996Z I SharedDeviceModeGuard Shared device mode guard initialized 
+2026-12-03T10:39:22.010Z DATA AppBootRecorder installedPackages: {com.microsoft.windowsintune.companyportal=NotInstalled, com.azure.authenticator=NotInstalled}  
+2026-12-03T10:39:22.010Z I AppBootRecorder startWaitingForActivity in foreground, started ColdActivity 
+2026-12-03T10:39:22.037Z DATA lv.a Build model matches: false 
+2026-12-03T10:39:22.038Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T10:39:22.052Z DATA uo.f migrateADALCacheKey was skipped because it has already been performed 7732152363ms ago 
+2026-12-03T10:39:22.052Z DATA uo.f Oneauth MSA ramp state is set and locked to true for remainder of this session 
+2026-12-03T10:39:22.052Z DATA uo.f Initializing OneAuth TSL 
+2026-12-03T10:39:22.088Z DATA OneAuthMigration Starting first discoverAccounts call to find accounts and make them known to OneAuth's stack 
+2026-12-03T10:39:22.092Z DATA uo.f OneAuth telemetry audienceType: Production 
+2026-12-03T10:39:22.102Z DATA RampManager getAllRampsState took 2ms 
+2026-12-03T10:39:22.104Z DATA uo.f Attempting to configure OneAuth with flight ANDROID_BROKER_FOR_MSA to enable broker 
+2026-12-03T10:39:22.104Z DATA uo.f Attempting to configure OneAuth with flight REFRESH_TOKEN_ALLOWED_WITH_BROKER to enable client as fallback from broker refreshes 
+2026-12-03T10:39:22.104Z DATA uo.f OneAuth configuration with MSA Broker ramp: true 
+2026-12-03T10:39:22.104Z DATA uo.f OneAuth redirectURI : msauth://com.microsoft.skydrive/gSoqzhbCjkyvI%2Fl7kC7IdG7KbPU%3D 
+2026-12-03T10:39:22.114Z DATA uo.f OneAuth setFlightValues succeeded 
+2026-12-03T10:39:22.179Z DATA uo.f OneAuth configured without errors 
+2026-12-03T10:39:22.186Z DATA uo.f Configuration of OneAuth (not including migration, etc.) took 98 ms 
+2026-12-03T10:39:22.202Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T10:39:22.205Z DATA SamsungMigrationUpsellJob checkIfJobIsValid called() 
+2026-12-03T10:39:22.206Z E SamsungAuthUtils Could not get MigrationState response - Unknown state java.lang.IllegalArgumentException: Unknown authority com.samsung.android.scloud.app.ui.datamigrator.linkcontext 
+2026-12-03T10:39:22.207Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T10:39:22.207Z I SamsungMigrationUpsellJob Samsung migration info doesn't exist or isn't supported 
+2026-12-03T10:39:22.207Z DATA SamsungMigrationUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T10:39:22.216Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T10:39:22.219Z DATA MeridianUpsellJob isEnabled: false, timesShown: 0, allAppsSetUp: false, areNotificationsEnabled, true, isChannelEnabled: true 
+2026-12-03T10:39:22.219Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T10:39:22.220Z DATA MeridianUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T10:39:22.229Z DATA com.microsoft.authorization.cloudaccounts.c Read ServiceConnections list from preferences: 0 
+2026-12-03T10:39:22.229Z DATA com.microsoft.authorization.cloudaccounts.c Read hidden cloud account IDs list from preferences: 0 
+2026-12-03T10:39:22.236Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: accountIds count=0 (from AccountManager) 
+2026-12-03T10:39:22.236Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: driveSelection is null 
+2026-12-03T10:39:22.238Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface DrivesProvider::deleteContent deletes all drives (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/providers/drivesprovider.cpp:509) 
+2026-12-03T10:39:22.242Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: result=0 
+2026-12-03T10:39:22.243Z DATA AccountCleanupJob numRowsDeleted=0 
+2026-12-03T10:39:22.243Z I dp.i cleanUpAccountsCache 
+2026-12-03T10:39:22.260Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T10:39:22.261Z I FileUploadUtils isSupportedAutoUploadAccountAvailable returned false because no supported account found. 
+2026-12-03T10:39:22.262Z DATA DailyJob Received request for com.microsoft.skydrive.jobs.LocalNotificationDailyJob to run between 11:00:00.000 and 17:00:00.000 (absolute time of day) 
+2026-12-03T10:39:22.263Z DATA DailyJob Scheduled time for com.microsoft.skydrive.jobs.LocalNotificationDailyJob is to run between 21:48:57.000 and 27:48:57.000 from now 
+2026-12-03T10:39:22.271Z E SamsungAccountManagerUtils Package name not found 
+2026-12-03T10:39:22.272Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T10:39:22.317Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.localmoj.notifications.LocalMojSystemBroadcastsReceiver 
+2026-12-03T10:39:22.318Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.receiver.BootAtStartupReceiver 
+2026-12-03T10:39:22.319Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.upload.SdCardMountReceiver 
+2026-12-03T10:39:22.320Z I AppBootRecorder isAppInForeground for packageName: com.microsoft.skydrive 
+2026-12-03T10:39:22.321Z I AppBootRecorder isAppInForeground found processName: com.microsoft.skydrive 
+2026-12-03T10:39:22.321Z I AppBootRecorder importance: 125 
+2026-12-03T10:39:22.321Z I AppBootRecorder importanceReasonCode: 1 
+2026-12-03T10:39:22.321Z I AppBootRecorder importanceReasonPid: 24355 
+2026-12-03T10:39:22.321Z I AppBootRecorder importanceReasonComponent: ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.content.StorageAccessProvider} 
+2026-12-03T10:39:22.321Z I AppBootRecorder AppBootDetectForeground found in background 
+2026-12-03T10:39:22.323Z I AppBootRecorder startWaitingForWarmActivity in background, waiting for WarmActivity 
+2026-12-03T10:39:22.521Z E SharedDeviceModeManager Could not determine device mode, treating device as not shared 
+2026-12-03T10:39:22.522Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T10:39:22.526Z E SharedDeviceModeManager Device mode still unknown; keeping pending data-removal demands 
+2026-12-03T10:39:24.208Z DATA OneAuthNetworkTasks DiscoverAccounts returned with result0 and with accountnull time (ms): 2022 
+2026-12-03T10:39:24.208Z DATA OneAuthNetworkTasks DiscoverAccounts completed 
+2026-12-03T10:39:24.235Z DATA OneAuthMigration MSATokenImport was not performed because no MSA account needed to be migrated 
+2026-12-03T10:49:55.737Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Merge wal to database. before merge: 0 after merge: 0 first db action on: 1796294361 now: 1796294995 time to merge: 4 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/databaseidle.cpp:116) 
+2026-12-03T10:49:55.738Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Syncing local favorites with cloud (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/commands/favoritessyncmanager.cpp:59) 
+2026-12-03T11:49:02.794Z DATA SkyDriveBuildFlavor[main] Sweeping context does nothing in main build flavor 
+2026-12-03T11:49:04.236Z DATA RampManager Initialize ramps called with 367 ramps, 7 device level experiments, ecsConfigTags:  
+2026-12-03T11:49:04.702Z DATA com.microsoft.skydrive.SkyDriveApplication initializeRampSettings complete with proof = 500 
+2026-12-03T11:49:04.706Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T11:49:04.711Z DATA OneDSUtils PrivacyGuard is not enabled 
+2026-12-03T11:49:04.711Z DATA OneDSUtils Sanitizer enabled: true 
+2026-12-03T11:49:04.729Z DATA OneDSCacheClear OneDS cache clearance is not needed or disabled by ramp 
+2026-12-03T11:49:04.768Z DATA RampManager getAllRampsState took 8ms 
+2026-12-03T11:49:05.069Z DATA uo.f Oneauth AAD ramp state is set and locked to true for remainder of this session 
+2026-12-03T11:49:05.070Z DATA OneAuth Set configuration in SkyDriveApplication#attachBaseContext 
+2026-12-03T11:49:05.072Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libMicrosoft.AugLoop.Client.Jni.so in APK 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libOneAuth.so in APK 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libPdfControl.so in APK 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libQt.so in APK 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libandroidx.graphics.path.so in APK 
+2026-12-03T11:49:05.101Z DATA OneDriveCore Found library lib/arm64-v8a/libc++_shared.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libcore.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libdatastore_shared_counter.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libfmt.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libgoogle_breakpad.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libimage_processing_util_jni.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libmaesdk.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libmip_unified.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libmlkitcommonpipeline.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libpcre2-8.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libpdf_mip.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libpugixml.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/librhash.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libsqlite3.so in APK 
+2026-12-03T11:49:05.102Z DATA OneDriveCore Found library lib/arm64-v8a/libsurface_util_jni.so in APK 
+2026-12-03T11:49:05.103Z DATA OneDriveCore Found library lib/arm64-v8a/libtensorflowlite_jni_gms_client.so in APK 
+2026-12-03T11:49:05.103Z DATA OneDriveCore Found library lib/arm64-v8a/libvroom.so in APK 
+2026-12-03T11:49:05.103Z DATA OneDriveCore Found library lib/arm64-v8a/libxml2.so in APK 
+2026-12-03T11:49:05.410Z W OneDriveCore Library libcrypto.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libssl.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5Core.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5AndroidExtras.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5Network.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5Sql.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5Xml.so not found in APK 
+2026-12-03T11:49:05.411Z W OneDriveCore Library libQt5Concurrent.so not found in APK 
+2026-12-03T11:49:07.550Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpApplication (uses asio) (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpapplicationmanager.cpp:17) 
+2026-12-03T11:49:07.552Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface IApplication has been started (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:103) 
+2026-12-03T11:49:07.552Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Performing time-extensive initialization (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:100) 
+2026-12-03T11:49:07.556Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Setting max thread count to 16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:26) 
+2026-12-03T11:49:07.557Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpThreadPool with max thread count:  16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:28) 
+2026-12-03T11:49:07.558Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Initializing XPCryptographicHash using rhash with fileHashBufferSizeInKB= 0 (/Users/runner/work/1/s/CrossPlatform/Qt/cryptographic/xpcryptographichash.cpp:17) 
+2026-12-03T11:49:07.573Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening database  /data/user/0/com.microsoft.skydrive/files/QTMetadata.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5226) 
+2026-12-03T11:49:07.644Z V WifiAvailableJob Scheduling a WifiAvailableJob job. 
+2026-12-03T11:49:07.763Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface ICU dlopen failed:  dlopen failed: library "libicu.so" not found (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/collation/sqlitetextcomparecollation.cpp:163) 
+2026-12-03T11:49:07.764Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T11:49:07.779Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Current DB version is  270 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5998) 
+2026-12-03T11:49:07.781Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Log the database file info (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:169) 
+2026-12-03T11:49:07.786Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db size: 1167360 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T11:49:07.789Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-wal size: 0 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T11:49:07.797Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-shm size: 32768 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T11:49:07.828Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T11:49:07.852Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T11:49:07.878Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface onAppLaunch: updates records:  0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/telemetry/fullsynceventtracker.cpp:42) 
+2026-12-03T11:49:07.880Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening offline database  /data/user/0/com.microsoft.skydrive/files/OfflineSelection.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlinedatabase.cpp:81) 
+2026-12-03T11:49:07.895Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T11:49:07.897Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface OfflineSelectionDatabaseStorage loading all explicit offline items from the metadata database (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlineselectiondatabasestorage.cpp:51) 
+2026-12-03T11:49:07.904Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:168) 
+2026-12-03T11:49:07.906Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:176) 
+2026-12-03T11:49:07.908Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Reset SP Lists Comments on Launch (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:146) 
+2026-12-03T11:49:07.931Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:152) 
+2026-12-03T11:49:07.934Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:162) 
+2026-12-03T11:49:07.937Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface cleanOrphanedCacheAsyncIfNecessary has the settings to run cleanup false (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/streamcache/streamcache.cpp:679) 
+2026-12-03T11:49:07.967Z DATA SingularEventTracker SingularEventTracker: stashed wasPersonalSignedIn=false 
+2026-12-03T11:49:08.175Z DATA com.microsoft.skydrive.SkyDriveApplication onCreate - Importance: 230 [BACKGROUND INIT] 
+2026-12-03T11:49:08.180Z DATA OneAuth Init oneauth in SkyDriveApplication start - Skip adal secret key setup 
+2026-12-03T11:49:08.204Z DATA InstallReferrerProcessor processGooglePlayInstallReferrer exited early: install referrer ramp or oneauth ramps disabled or referrer already processed. 
+2026-12-03T11:49:08.212Z DATA RampManager getAllRampsState took 2ms 
+2026-12-03T11:49:08.222Z DATA XiaomiPreinstallUtils checkIsPreinstalled =  
+2026-12-03T11:49:08.223Z DATA uo.f InitOneAuthPreReqs 
+2026-12-03T11:49:08.223Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T11:49:08.225Z DATA PartnerAttributionProvider Provided account isn't a personal account 
+2026-12-03T11:49:08.231Z I SharedDeviceModeGuard Shared device mode guard initialized 
+2026-12-03T11:49:08.249Z DATA AppBootRecorder installedPackages: {com.microsoft.windowsintune.companyportal=NotInstalled, com.azure.authenticator=NotInstalled}  
+2026-12-03T11:49:08.249Z I AppBootRecorder startWaitingForActivity in foreground, started ColdActivity 
+2026-12-03T11:49:08.271Z DATA lv.a Build model matches: false 
+2026-12-03T11:49:08.274Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T11:49:08.281Z DATA uo.f migrateADALCacheKey was skipped because it has already been performed 7736338592ms ago 
+2026-12-03T11:49:08.281Z DATA uo.f Oneauth MSA ramp state is set and locked to true for remainder of this session 
+2026-12-03T11:49:08.281Z DATA uo.f Initializing OneAuth TSL 
+2026-12-03T11:49:08.344Z DATA OneAuthMigration Starting first discoverAccounts call to find accounts and make them known to OneAuth's stack 
+2026-12-03T11:49:08.354Z DATA uo.f OneAuth telemetry audienceType: Production 
+2026-12-03T11:49:08.381Z DATA RampManager getAllRampsState took 6ms 
+2026-12-03T11:49:08.385Z DATA uo.f Attempting to configure OneAuth with flight ANDROID_BROKER_FOR_MSA to enable broker 
+2026-12-03T11:49:08.385Z DATA uo.f Attempting to configure OneAuth with flight REFRESH_TOKEN_ALLOWED_WITH_BROKER to enable client as fallback from broker refreshes 
+2026-12-03T11:49:08.385Z DATA uo.f OneAuth configuration with MSA Broker ramp: true 
+2026-12-03T11:49:08.386Z DATA uo.f OneAuth redirectURI : msauth://com.microsoft.skydrive/gSoqzhbCjkyvI%2Fl7kC7IdG7KbPU%3D 
+2026-12-03T11:49:08.412Z DATA uo.f OneAuth setFlightValues succeeded 
+2026-12-03T11:49:08.619Z DATA uo.f OneAuth configured without errors 
+2026-12-03T11:49:08.637Z DATA uo.f Configuration of OneAuth (not including migration, etc.) took 291 ms 
+2026-12-03T11:49:08.662Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T11:49:08.666Z DATA SamsungMigrationUpsellJob checkIfJobIsValid called() 
+2026-12-03T11:49:08.669Z E SamsungAuthUtils Could not get MigrationState response - Unknown state java.lang.IllegalArgumentException: Unknown authority com.samsung.android.scloud.app.ui.datamigrator.linkcontext 
+2026-12-03T11:49:08.671Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T11:49:08.671Z I SamsungMigrationUpsellJob Samsung migration info doesn't exist or isn't supported 
+2026-12-03T11:49:08.673Z DATA SamsungMigrationUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T11:49:08.687Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T11:49:08.688Z DATA MeridianUpsellJob isEnabled: false, timesShown: 0, allAppsSetUp: false, areNotificationsEnabled, true, isChannelEnabled: true 
+2026-12-03T11:49:08.688Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T11:49:08.689Z DATA MeridianUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T11:49:08.723Z DATA com.microsoft.authorization.cloudaccounts.c Read ServiceConnections list from preferences: 0 
+2026-12-03T11:49:08.723Z DATA com.microsoft.authorization.cloudaccounts.c Read hidden cloud account IDs list from preferences: 0 
+2026-12-03T11:49:08.759Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: accountIds count=0 (from AccountManager) 
+2026-12-03T11:49:08.760Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: driveSelection is null 
+2026-12-03T11:49:08.764Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface DrivesProvider::deleteContent deletes all drives (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/providers/drivesprovider.cpp:509) 
+2026-12-03T11:49:08.811Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: result=0 
+2026-12-03T11:49:08.819Z DATA AccountCleanupJob numRowsDeleted=0 
+2026-12-03T11:49:08.820Z I dp.i cleanUpAccountsCache 
+2026-12-03T11:49:08.993Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T11:49:08.997Z E SharedDeviceModeManager Could not determine device mode, treating device as not shared 
+2026-12-03T11:49:09.012Z I FileUploadUtils isSupportedAutoUploadAccountAvailable returned false because no supported account found. 
+2026-12-03T11:49:09.020Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T11:49:09.034Z E SharedDeviceModeManager Device mode still unknown; keeping pending data-removal demands 
+2026-12-03T11:49:09.147Z E SamsungAccountManagerUtils Package name not found 
+2026-12-03T11:49:09.155Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T11:49:09.205Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.localmoj.notifications.LocalMojSystemBroadcastsReceiver 
+2026-12-03T11:49:09.207Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.receiver.BootAtStartupReceiver 
+2026-12-03T11:49:09.210Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.upload.SdCardMountReceiver 
+2026-12-03T11:49:09.213Z I AppBootRecorder isAppInForeground for packageName: com.microsoft.skydrive 
+2026-12-03T11:49:09.221Z I AppBootRecorder isAppInForeground found processName: com.microsoft.skydrive 
+2026-12-03T11:49:09.221Z I AppBootRecorder importance: 400 
+2026-12-03T11:49:09.222Z I AppBootRecorder importanceReasonCode: 0 
+2026-12-03T11:49:09.222Z I AppBootRecorder importanceReasonPid: 0 
+2026-12-03T11:49:09.222Z I AppBootRecorder importanceReasonComponent: null 
+2026-12-03T11:49:09.222Z I AppBootRecorder AppBootDetectForeground found in background 
+2026-12-03T11:49:09.229Z I AppBootRecorder startWaitingForWarmActivity in background, waiting for WarmActivity 
+2026-12-03T11:50:29.055Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Merge wal to database. before merge: 0 after merge: 0 first db action on: 1796298547 now: 1796298629 time to merge: 4 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/databaseidle.cpp:116) 
+2026-12-03T15:31:31.408Z DATA SkyDriveBuildFlavor[main] Sweeping context does nothing in main build flavor 
+2026-12-03T15:31:31.560Z DATA RampManager Initialize ramps called with 367 ramps, 7 device level experiments, ecsConfigTags:  
+2026-12-03T15:31:31.739Z DATA com.microsoft.skydrive.SkyDriveApplication initializeRampSettings complete with proof = 500 
+2026-12-03T15:31:31.741Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T15:31:31.742Z DATA OneDSUtils PrivacyGuard is not enabled 
+2026-12-03T15:31:31.742Z DATA OneDSUtils Sanitizer enabled: true 
+2026-12-03T15:31:31.747Z DATA OneDSCacheClear OneDS cache clearance is not needed or disabled by ramp 
+2026-12-03T15:31:31.753Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T15:31:31.908Z DATA uo.f Oneauth AAD ramp state is set and locked to true for remainder of this session 
+2026-12-03T15:31:31.908Z DATA OneAuth Set configuration in SkyDriveApplication#attachBaseContext 
+2026-12-03T15:31:31.909Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libMicrosoft.AugLoop.Client.Jni.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libOneAuth.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libPdfControl.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libQt.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libandroidx.graphics.path.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libc++_shared.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libcore.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libdatastore_shared_counter.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libfmt.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libgoogle_breakpad.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libimage_processing_util_jni.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libmaesdk.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libmip_unified.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libmlkitcommonpipeline.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libpcre2-8.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libpdf_mip.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libpugixml.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/librhash.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libsqlite3.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libsurface_util_jni.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libtensorflowlite_jni_gms_client.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libvroom.so in APK 
+2026-12-03T15:31:31.937Z DATA OneDriveCore Found library lib/arm64-v8a/libxml2.so in APK 
+2026-12-03T15:31:31.955Z DATA com.microsoft.odsp.c0 Ramps updated from ECS with config Ids: P-X-1739917-2-13,P-X-1721673-2-9,P-X-1721686-1-15,P-X-1755518-2-13,P-X-1733176-2-19,P-X-1733285-2-21,P-X-1755517-2-11,P-X-1648312-2-15,P-X-1642189-2-17,P-X-1648310-1-9,P-X-1642188-1-11,P-X-1733286-1-11,P-X-1655899-1-9,P-X-1630726-1-17,P-X-1663977-2-17,P-X-1663958-2-13,P-X-1733177-1-11,P-X-1655136-2-15,P-X-1655134-1-9,P-X-1639829-1-17,P-X-1525914-2-9,P-X-1581884-2-15,P-X-1565046-2-19,P-X-1581888-1-15,P-X-1628474-1-9,P-X-1572207-1-21,P-X-1565047-3-23,P-X-1572204-2-21,P-X-1436762-2-21,P-X-1423885-2-13,P-X-117895-3-8,P-X-1451741-1-13,P-X-1468383-2-6,P-X-1460779-1-5,P-X-1238051-2-11,P-X-1259385-1-15,P-X-1259386-1-13,P-X-1222816-2-21,P-X-1231093-2-17,P-X-1233407-2-11,P-X-1206111-2-16,P-X-1223875-2-25,P-X-1169916-2-11,P-X-1125913-2-19,P-X-1045952-2-17,P-X-1146526-2-7,P-X-1134108-2-9,P-X-1119288-1-11,P-X-1130789-2-7,P-X-1053341-2-5,P-E-1815422-C1-6,P-E-2104869-C1-6,P-E-2104861-T2-8,P-E-2088363-T3-8,P-E-1925621-2-9,P-E-1900257-T3-6,P-E-1906442-2-9,P-E-1894855-2-8,P-E-1898569-C1-7,P-E-1894849-2-8,P-E-1829780-C1-10,P-E-1854661-2-11,P-E-1854659-2-10,P-E-1854937-T2-6,P-E-1858395-C1-7,P-E-1854934-T2-7,P-E-1843995-2-10,P-E-1829896-T2-7,P-E-1843990-T2-9,P-E-1829768-2-13,P-E-1834580-C1-8,P-E-1834570-2-8,P-E-1830812-T2-8,P-E-1830867-C1-6,P-E-1834573-C1-7,P-E-1834557-2-7,P-E-1826486-2-10,P-E-1808379-2-10,P-E-1812967-2-10,P-E-1828889-2-12,P-E-1807613-2-10,P-E-1828883-C1-6,P-E-1812963-2-9,P-E-1825057-2-9,P-E-1824336-2-10,P-E-1813450-C1-8,P-E-1794613-C1-8,P-E-1789397-C1-5,P-E-1755882-T2-6,P-E-1089456-A3-3,P-E-1058744-C1-5,P-E-1055178-C1-4,P-E-1037212-A1-3,P-E-1036373-C1-6,P-E-1045064-A1-3,P-E-1036377-T2-6,P-E-1015527-3-10,P-E-1007363-3-6,P-E-81629-A1-4,P-E-88162-T2-8,P-E-70567-A1-4,P-E-81628-C1-4,P-E-73542-A2-11,P-E-73962-A2-3,P-E-63863-A3-6,P-E-39342-T2-9,P-E-61170-A1-4,P-E-60907-A3-13,P-E-60908-A1-8,P-E-54519-2-6,P-E-49225-C1-4,P-E-48510-C1-5,P-E-46988-C1-3,P-E-43242-C1-6,P-E-38638-C1-3,P-E-37635-C1-4,P-E-26698-2-7,P-E-26646-2-5,P-E-25301-C1-6,P-E-24859-2-3,P-E-24979-C1-5,P-E-22703-C1-4,P-E-23106-C1-5,P-E-22553-2-5,P-E-20764-2-4,P-R-2085205-1-6,P-R-2076692-2-2,P-R-2075321-1-9,P-R-2063785-1-3,P-R-2063791-1-3,P-R-2064743-C1-1,P-R-2064741-2-1,P-R-2055515-1-7,P-R-2048002-2-2,P-R-2008570-2-2,P-R-2008569-2-2,P-R-2008544-2-2,P-R-2004639-1-9,P-R-1900260-1-7,P-R-1917204-1-8,P-R-1937742-1-6,P-R-1925139-1-9,P-R-1929048-1-7,P-R-1917181-1-9,P-R-1924955-1-7,P-R-1915852-1-6,P-R-1914044-1-6,P-R-1912395-2-2,P-R-1912373-2-2,P-R-1908366-1-7,P-R-1898590-1-10,P-R-1906619-1-7,P-R-1904628-1-6,P-R-1888298-1-8,P-R-1895496-1-8,P-R-1887598-1-10,P-R-1888297-1-9,P-R-1884917-1-6,P-R-1882066-1-8,P-R-1881122-1-7,P-R-1880912-1-6,P-R-1871470-1-6,P-R-1867142-1-8,P-R-1875027-2-2,P-R-1874962-1-7,P-R-1873155-1-7,P-R-1873149-2-2,P-R-1872130-2-1,P-R-1871344-1-9,P-R-1871073-1-6,P-R-1866431-1-7,P-R-1865161-2-2,P-R-1865039-1-8,P-R-1860422-1-9,P-R-1860085-2-2,P-R-1855571-1-8,P-R-1856064-1-6,P-R-1853129-1-8,P-R-1850346-1-6,P-R-1848281-1-9,P-R-1847155-1-7,P-R-1847153-1-7,P-R-1846537-1-7,P-R-1846023-1-7,P-R-1840805-1-9,P-R-1839813-1-8,P-R-1833942-1-8,P-R-1833937-1-8,P-R-1835043-1-7,P-R-1834181-1-7,P-R-1833621-1-7,P-R-1831163-1-7,P-R-1828693-1-8,P-R-1827562-1-8,P-R-1826860-1-7,P-R-1825873-1-6,P-R-1825878-1-7,P-R-1822163-1-6,P-R-1820318-1-2,P-R-1820419-1-2,P-R-1820416-1-2,P-R-1820409-1-2,P-R-1820404-1-2,P-R-1820397-1-2,P-R-1820395-1-2,P-R-1820390-1-2,P-R-1820373-1-2,P-R-1820330-1-2,P-R-1820329-1-2,P-R-1820327-2-1,P-R-1820319-1-2,P-R-1820317-1-2,P-R-1820316-1-2,P-R-1820312-1-2,P-R-1820310-1-2,P-R-1820308-1-2,P-R-1820294-2-2,P-R-1819441-2-1,P-R-1819437-1-2,P-R-1819029-1-6,P-R-1817988-1-7,P-R-1818917-1-6,P-R-1817818-1-6,P-R-1817560-1-7,P-R-1816422-1-7,P-R-1816326-1-7,P-R-1815761-1-9,P-R-1815581-1-6,P-R-1814606-1-5,P-R-1812805-1-7,P-R-1813663-1-5,P-R-1812503-1-5,P-R-1812497-1-5,P-R-1812495-1-10,P-R-1812287-1-5,P-R-1810125-1-6,P-R-1809881-1-8,P-R-1807836-1-9,P-R-1807330-1-6,P-R-1790625-1-6,P-R-1800335-1-6,P-R-1800693-1-6,P-R-1798685-1-7,P-R-1796502-1-7,P-R-1796364-1-6,P-R-1794554-1-8,P-R-1790391-1-6,P-R-1790526-1-6,P-R-1785185-1-7,P-R-1778554-1-5,P-R-1786724-1-4,P-R-1786722-1-6,P-R-1781276-1-8,P-R-1781467-1-7,P-R-1780874-1-6,P-R-1777972-1-6,P-R-1777479-1-7,P-R-1773920-1-8,P-R-1776729-1-9,P-R-1772151-1-4,P-R-1776420-1-5,P-R-1774729-1-8,P-R-1774579-1-6,P-R-1774655-1-6,P-R-1774580-1-6,P-R-1773051-1-5,P-R-1771764-1-6,P-R-1771128-1-6,P-R-1770470-1-8,P-R-1769554-1-7,P-R-1766240-1-7,P-R-1765789-1-7,P-R-1764042-1-5,P-R-1764039-1-5,P-R-1764606-1-8,P-R-1764415-1-5,P-R-1764314-1-6,P-R-1762588-1-6,P-R-1761940-1-6,P-R-1762374-2-17,P-R-1761888-1-7,P-R-1761926-1-7,P-R-1756705-1-5,P-R-1756699-1-5,P-R-1755565-1-6,P-R-1751825-1-6,P-R-1749334-1-4,P-R-1738388-1-6,P-R-1625060-1-8,P-R-1735188-1-9,P-R-1734447-1-6,P-R-1732820-1-6,P-R-1726750-1-7,P-R-1724655-1-9,P-R-1721825-1-12,P-R-1721242-1-5,P-R-1713396-1-8,P-R-1711519-1-8,P-R-1709204-1-7,P-R-1704307-1-9,P-R-1691266-1-8,P-R-1692747-1-5,P-R-1678948-1-8,P-R-1644699-1-7,P-R-1655395-1-9,P-R-1654520-1-6,P-R-1651024-1-6,P-R-1650850-1-8,P-R-1644153-1-5,P-R-1641351-1-6,P-R-1638620-1-6,P-R-1635589-1-5,P-R-1632082-1-6,P-R-1633248-1-7,P-R-1631210-1-6,P-R-1631165-1-3,P-R-1630748-1-10,P-R-1623018-1-3,P-R-1626234-1-7,P-R-1625959-1-7,P-R-1621559-1-7,P-R-1619105-1-7,P-R-1620265-1-8,P-R-1619750-1-7,P-R-1615580-1-5,P-R-1609419-1-9,P-R-1608964-1-11,P-R-1607159-1-7,P-R-1605050-1-9,P-R-1603346-1-9,P-R-1602907-1-6,P-R-1597243-1-8,P-R-1584258-1-6,P-R-1588048-1-5,P-R-1587268-1-7,P-R-1585709-1-11,P-R-1585482-1-6,P-R-1577526-1-7,P-R-1577006-1-6,P-R-1576454-1-7,P-R-1572590-1-7,P-R-1571618-1-7,P-R-1564199-1-9,P-R-1562100-1-6,P-R-1560597-1-5,P-R-1557234-1-5,P-R-1550628-1-7,P-R-1550017-1-7,P-R-1546288-1-9,P-R-1534803-1-5,P-R-1527529-1-5,P-R-1476305-1-3,P-R-1471347-1-11,P-R-1467124-1-7,P-R-1466814-1-10,P-R-1464052-1-8,P-R-1433526-1-8,P-R-1448276-1-5,P-R-1464233-1-6,P-R-1448282-1-7,P-R-1439399-1-12,P-R-1438684-1-7,P-R-1437414-1-7,P-R-1425826-1-6,P-R-1415791-1-6,P-R-1380514-1-7,P-R-1301308-1-12,P-R-1293722-1-9,P-R-1290782-1-11,P-R-1265983-1-12,P-R-1288714-1-7,P-R-1279499-1-4,P-R-1276762-1-3,P-R-1272534-1-8,P-R-1271671-1-8,P-R-1269005-1-8,P-R-1265489-2-8,P-R-1265490-2-10,P-R-1263795-1-5,P-R-1263833-1-3,P-R-1262774-1-1,P-R-1259198-1-6,P-R-1259154-1-10,P-R-1259062-1-5,P-R-1259064-1-10,P-R-1255521-1-2,P-R-1255308-1-7,P-R-1253045-1-5,P-R-1253047-1-6,P-R-1252688-1-9,P-R-1249459-1-5,P-R-1248984-2-8,P-R-1247034-1-3,P-R-1245594-2-4,P-R-1244044-1-5,P-R-1243744-1-9,P-R-1240900-2-7,P-R-1240173-1-6,P-R-1240174-1-5,P-R-1239405-1-3,P-R-1232716-2-7,P-R-1231815-2-5,P-R-1229590-1-6,P-R-1229585-1-6,P-R-1229767-1-2,P-R-1229555-1-4,P-R-1227719-1-7,P-R-1226347-1-6,P-R-1226190-1-7,P-R-1224351-1-4,P-R-1186993-1-3,P-R-1174335-1-7,P-R-1176093-2-3,P-R-1174180-1-5,P-R-1166445-1-6,P-R-1159554-1-7,P-R-1159558-1-7,P-R-1159555-1-7,P-R-1159557-1-7,P-R-1159551-1-7,P-R-1159553-1-7,P-R-1152144-1-3,P-R-1145365-1-7,P-R-1150175-1-7,P-R-1145367-1-5,P-R-1148458-1-6,P-R-1136526-1-5,P-R-1133453-1-7,P-R-1132368-1-6,P-R-1128449-1-11,P-R-1126285-1-6,P-R-1119315-1-5,P-R-1125790-1-3,P-R-1125133-1-8,P-R-1119534-2-8,P-R-1118042-1-4,P-R-1118041-1-5,P-R-1118096-1-7,P-R-1116003-1-5,P-R-1115996-1-7,P-R-1115799-1-5,P-R-1115798-1-6,P-R-1115796-1-6,P-R-1107926-1-7,P-R-89584-1-8,P-R-1098441-1-1,P-R-1096197-1-7,P-R-1094486-1-11,P-R-1091904-1-3,P-R-1084369-1-4,P-R-1084856-1-6,P-R-1082263-1-6,P-R-1081102-1-5,P-R-1080984-1-6,P-R-1081421-1-5,P-R-1081403-1-8,P-R-1078436-1-6,P-R-1076550-1-4,P-R-1074649-1-7,P-R-1073456-1-3,P-R-1067174-1-5,P-R-1069719-1-5,P-R-1069984-1-2,P-R-1067660-1-7,P-R-1066457-1-12,P-R-1064631-1-3,P-R-1064628-1-4,P-R-1064119-1-5,P-R-1064117-1-6,P-R-1063207-1-3,P-R-1062214-1-2,P-R-1061752-1-11,P-R-1059232-1-7,P-R-1058852-1-2,P-R-1055259-1-20,P-R-1056993-1-7,P-R-1056147-1-8,P-R-1056141-1-2,P-R-1055560-1-6,P-R-1053346-1-1,P-R-1050931-1-3,P-R-1048268-1-6,P-R-1047536-1-6,P-R-1046014-1-6,P-R-1045984-1-2,P-R-1037228-1-16,P-R-1040857-1-2,P-R-1040634-1-6,P-R-1038389-1-5,P-R-1028331-1-11,P-R-1035869-1-9,P-R-1034159-1-9,P-R-1030721-1-6,P-R-1027858-1-4,P-R-1026486-1-11,P-R-1026166-1-6,P-R-1024069-1-7,P-R-1021654-1-5,P-R-1021646-1-2,P-R-1019772-1-8,P-R-1019108-1-7,P-R-1017372-1-6,P-R-1017156-1-2,P-R-1015310-1-2,P-R-1015297-1-2,P-R-1015296-1-2,P-R-1013003-1-6,P-R-1011201-1-10,P-R-1007575-1-5,P-R-1006555-1-5,P-R-1005911-1-2,P-R-1005910-1-2,P-R-1004576-1-5,P-R-1002142-1-11,P-R-1003203-1-4,P-R-1003155-1-2,P-R-117800-1-6,P-R-116863-1-12,P-R-111688-1-7,P-R-110407-1-7,P-R-108081-1-8,P-R-99838-1-2,P-R-98119-1-2,P-R-97668-1-4,P-R-97244-1-2,P-R-96384-1-3,P-R-94175-1-6,P-R-90947-1-5,P-R-90616-1-2,P-R-89741-1-3,P-R-89266-1-2,P-R-89245-1-11,P-R-88175-1-5,P-R-87109-1-2,P-R-84485-1-2,P-R-84111-1-6,P-R-83815-1-3,P-R-82703-1-6,P-R-60453-1-16,P-R-81842-1-2,P-R-79708-1-3,P-R-79041-1-19,P-R-78704-1-7,P-R-78708-1-2,P-R-78703-1-2,P-R-78410-1-3,P-R-77649-1-3,P-R-73354-1-3,P-R-73353-1-2,P-R-72821-1-3,P-R-70129-1-4,P-R-65108-1-20,P-R-67117-2-17,P-R-65565-1-10,P-R-66972-1-2,P-R-66821-1-2,P-R-65561-1-4,P-R-65248-1-4,P-R-64127-1-4,P-R-63344-1-4,P-R-63038-1-3,P-R-62092-1-6,P-R-61513-1-8,P-R-53554-1-8,P-R-50238-1-2,P-R-49501-1-37,P-R-45578-1-2,P-R-42291-1-18,P-R-40260-1-2,P-R-28873-1-6,P-R-27968-1-5,P-R-27962-1-5,P-R-27511-1-12,P-D-2100983-1-2,P-D-2102025-1-3,P-D-2090931-1-3,P-D-2071034-1-5,P-D-2068729-1-5,P-D-2051773-1-3,P-D-2051776-1-3,P-D-2050762-1-8,P-D-2049362-1-4,P-D-1951713-1-6,P-D-1927653-1-3,P-D-1927655-1-3,P-D-1917842-1-3,P-D-1881814-1-3,P-D-1855641-1-2,P-D-1847649-1-2,P-D-1471208-1-1,P-D-118364-1-1,P-D-118363-1-1,P-D-18630-1-258,j50fg774:5030059,j1bij215:999069,0g32g101:998810,h6j6j131:993929,g1ef3317:992192,7g008568:983423,he64i817:983216,eghbc535:982984,i80bf488:982330,g1id4146:980750,adb8i678:980749,5b00e661:979973,a4j4e335:978825,6538f124:978824,9ci76907:971802,b8g49361:971801,614ci117:964099,b50c2592:918305,3532f552:918286,04h53527:866446,974ic454:855130,j01f7183:854616,62jbg802:836025,8ia48829:836007,dc297643:834385,842d6170:830191,h75gd552:802914,40g6d467:800551,8bea5948:703952,gfgi3310:702203,catherinetreatment2:700745,fb0c3691:675354,0faeg544:667399,d915b166:663956,d3eaj597:649497,493hf392:594802,6a342747:577373,cgcig280:576562,g6g11131:575511,7e087607:569794,ah3ah445:556880,926c1810:535331,ia68f145:530001,gaaje184:516949,pdfextractmergeexperimenttreatment:455883,hce74261:455257,h9d5f734:452048,8de28492:441371,bea58758:440257,d1jbf928:299322,pe1815422c1:1523169,pe2104869c1:1528655,pe21048612:1528651,pe20883633:1531357,pe19002573:1448454,pe1898569c1:1374229,pe18549372:1246091,pe1858395c1:1250197,pe18549342:1237448,pe18298962:1217659,pe18439902:1212326,pe18308122:1211058,pe1830867c1:1209609,pe1828883c1:1170348,pe1813450c1:1455136,pe1794613c1:1147795,pe1789397c1:1119885,pe17558822:1100242,pe1858400c1:1448148,pe18134592:1448145,pe18298942:1217850 
+2026-12-03T15:31:31.961Z DATA com.microsoft.odsp.c0 Removing cached ramps not found on the backend 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libcrypto.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libssl.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5Core.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5AndroidExtras.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5Network.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5Sql.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5Xml.so not found in APK 
+2026-12-03T15:31:32.012Z W OneDriveCore Library libQt5Concurrent.so not found in APK 
+2026-12-03T15:31:32.204Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpApplication (uses asio) (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpapplicationmanager.cpp:17) 
+2026-12-03T15:31:32.204Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface IApplication has been started (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:103) 
+2026-12-03T15:31:32.205Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Performing time-extensive initialization (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:100) 
+2026-12-03T15:31:32.206Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Setting max thread count to 16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:26) 
+2026-12-03T15:31:32.206Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpThreadPool with max thread count:  16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:28) 
+2026-12-03T15:31:32.207Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Initializing XPCryptographicHash using rhash with fileHashBufferSizeInKB= 0 (/Users/runner/work/1/s/CrossPlatform/Qt/cryptographic/xpcryptographichash.cpp:17) 
+2026-12-03T15:31:32.211Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening database  /data/user/0/com.microsoft.skydrive/files/QTMetadata.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5226) 
+2026-12-03T15:31:32.228Z V WifiAvailableJob Scheduling a WifiAvailableJob job. 
+2026-12-03T15:31:32.236Z DATA SingularEventTracker SingularEventTracker: stashed wasPersonalSignedIn=false 
+2026-12-03T15:31:32.253Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface ICU dlopen failed:  dlopen failed: library "libicu.so" not found (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/collation/sqlitetextcomparecollation.cpp:163) 
+2026-12-03T15:31:32.254Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T15:31:32.263Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Current DB version is  270 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5998) 
+2026-12-03T15:31:32.265Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Log the database file info (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:169) 
+2026-12-03T15:31:32.268Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db size: 1167360 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T15:31:32.269Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-wal size: 0 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T15:31:32.269Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-shm size: 32768 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T15:31:32.277Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T15:31:32.282Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T15:31:32.288Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T15:31:32.292Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface onAppLaunch: updates records:  0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/telemetry/fullsynceventtracker.cpp:42) 
+2026-12-03T15:31:32.292Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening offline database  /data/user/0/com.microsoft.skydrive/files/OfflineSelection.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlinedatabase.cpp:81) 
+2026-12-03T15:31:32.298Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T15:31:32.299Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface OfflineSelectionDatabaseStorage loading all explicit offline items from the metadata database (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlineselectiondatabasestorage.cpp:51) 
+2026-12-03T15:31:32.300Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:168) 
+2026-12-03T15:31:32.301Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:176) 
+2026-12-03T15:31:32.301Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Reset SP Lists Comments on Launch (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:146) 
+2026-12-03T15:31:32.303Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:152) 
+2026-12-03T15:31:32.304Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:162) 
+2026-12-03T15:31:32.305Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface cleanOrphanedCacheAsyncIfNecessary has the settings to run cleanup false (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/streamcache/streamcache.cpp:679) 
+2026-12-03T15:31:32.433Z DATA com.microsoft.skydrive.SkyDriveApplication onCreate - Importance: 125 [BACKGROUND INIT] 
+2026-12-03T15:31:32.438Z DATA OneAuth Init oneauth in SkyDriveApplication start - Skip adal secret key setup 
+2026-12-03T15:31:32.449Z DATA InstallReferrerProcessor processGooglePlayInstallReferrer exited early: install referrer ramp or oneauth ramps disabled or referrer already processed. 
+2026-12-03T15:31:32.455Z DATA XiaomiPreinstallUtils checkIsPreinstalled =  
+2026-12-03T15:31:32.456Z DATA uo.f InitOneAuthPreReqs 
+2026-12-03T15:31:32.457Z DATA RampManager getAllRampsState took 0ms 
+2026-12-03T15:31:32.462Z DATA RampManager getAllRampsState took 0ms 
+2026-12-03T15:31:32.463Z DATA PartnerAttributionProvider Provided account isn't a personal account 
+2026-12-03T15:31:32.467Z I SharedDeviceModeGuard Shared device mode guard initialized 
+2026-12-03T15:31:32.479Z DATA AppBootRecorder installedPackages: {com.microsoft.windowsintune.companyportal=NotInstalled, com.azure.authenticator=NotInstalled}  
+2026-12-03T15:31:32.479Z I AppBootRecorder startWaitingForActivity in foreground, started ColdActivity 
+2026-12-03T15:31:32.489Z DATA lv.a Build model matches: false 
+2026-12-03T15:31:32.489Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T15:31:32.492Z DATA uo.f migrateADALCacheKey was skipped because it has already been performed 7749682803ms ago 
+2026-12-03T15:31:32.492Z DATA uo.f Oneauth MSA ramp state is set and locked to true for remainder of this session 
+2026-12-03T15:31:32.492Z DATA uo.f Initializing OneAuth TSL 
+2026-12-03T15:31:32.508Z DATA OneAuthMigration Starting first discoverAccounts call to find accounts and make them known to OneAuth's stack 
+2026-12-03T15:31:32.511Z DATA uo.f OneAuth telemetry audienceType: Production 
+2026-12-03T15:31:32.519Z DATA RampManager getAllRampsState took 2ms 
+2026-12-03T15:31:32.521Z DATA uo.f Attempting to configure OneAuth with flight ANDROID_BROKER_FOR_MSA to enable broker 
+2026-12-03T15:31:32.521Z DATA uo.f Attempting to configure OneAuth with flight REFRESH_TOKEN_ALLOWED_WITH_BROKER to enable client as fallback from broker refreshes 
+2026-12-03T15:31:32.521Z DATA uo.f OneAuth configuration with MSA Broker ramp: true 
+2026-12-03T15:31:32.521Z DATA uo.f OneAuth redirectURI : msauth://com.microsoft.skydrive/gSoqzhbCjkyvI%2Fl7kC7IdG7KbPU%3D 
+2026-12-03T15:31:32.532Z DATA uo.f OneAuth setFlightValues succeeded 
+2026-12-03T15:31:32.580Z DATA uo.f OneAuth configured without errors 
+2026-12-03T15:31:32.584Z DATA uo.f Configuration of OneAuth (not including migration, etc.) took 76 ms 
+2026-12-03T15:31:32.596Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T15:31:32.598Z DATA SamsungMigrationUpsellJob checkIfJobIsValid called() 
+2026-12-03T15:31:32.599Z E SamsungAuthUtils Could not get MigrationState response - Unknown state java.lang.IllegalArgumentException: Unknown authority com.samsung.android.scloud.app.ui.datamigrator.linkcontext 
+2026-12-03T15:31:32.602Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T15:31:32.602Z I SamsungMigrationUpsellJob Samsung migration info doesn't exist or isn't supported 
+2026-12-03T15:31:32.603Z DATA SamsungMigrationUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T15:31:32.610Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T15:31:32.610Z DATA MeridianUpsellJob isEnabled: false, timesShown: 0, allAppsSetUp: false, areNotificationsEnabled, true, isChannelEnabled: true 
+2026-12-03T15:31:32.610Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T15:31:32.611Z DATA MeridianUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T15:31:32.621Z DATA com.microsoft.authorization.cloudaccounts.c Read ServiceConnections list from preferences: 0 
+2026-12-03T15:31:32.621Z DATA com.microsoft.authorization.cloudaccounts.c Read hidden cloud account IDs list from preferences: 0 
+2026-12-03T15:31:32.627Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: accountIds count=0 (from AccountManager) 
+2026-12-03T15:31:32.627Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: driveSelection is null 
+2026-12-03T15:31:32.630Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface DrivesProvider::deleteContent deletes all drives (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/providers/drivesprovider.cpp:509) 
+2026-12-03T15:31:32.634Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: result=0 
+2026-12-03T15:31:32.635Z DATA AccountCleanupJob numRowsDeleted=0 
+2026-12-03T15:31:32.635Z I dp.i cleanUpAccountsCache 
+2026-12-03T15:31:32.659Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T15:31:32.662Z I FileUploadUtils isSupportedAutoUploadAccountAvailable returned false because no supported account found. 
+2026-12-03T15:31:32.672Z E SamsungAccountManagerUtils Package name not found 
+2026-12-03T15:31:32.674Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T15:31:32.693Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.localmoj.notifications.LocalMojSystemBroadcastsReceiver 
+2026-12-03T15:31:32.694Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.receiver.BootAtStartupReceiver 
+2026-12-03T15:31:32.695Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.upload.SdCardMountReceiver 
+2026-12-03T15:31:32.696Z I AppBootRecorder isAppInForeground for packageName: com.microsoft.skydrive 
+2026-12-03T15:31:32.697Z I AppBootRecorder isAppInForeground found processName: com.microsoft.skydrive 
+2026-12-03T15:31:32.697Z I AppBootRecorder importance: 125 
+2026-12-03T15:31:32.697Z I AppBootRecorder importanceReasonCode: 1 
+2026-12-03T15:31:32.697Z I AppBootRecorder importanceReasonPid: 13598 
+2026-12-03T15:31:32.697Z I AppBootRecorder importanceReasonComponent: ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.content.StorageAccessProvider} 
+2026-12-03T15:31:32.697Z I AppBootRecorder AppBootDetectForeground found in background 
+2026-12-03T15:31:32.698Z I AppBootRecorder startWaitingForWarmActivity in background, waiting for WarmActivity 
+2026-12-03T15:31:32.805Z E SharedDeviceModeManager Could not determine device mode, treating device as not shared 
+2026-12-03T15:31:32.807Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T15:31:32.809Z E SharedDeviceModeManager Device mode still unknown; keeping pending data-removal demands 
+2026-12-03T15:31:34.646Z DATA OneAuthNetworkTasks DiscoverAccounts returned with result0 and with accountnull time (ms): 2062 
+2026-12-03T15:31:34.646Z DATA OneAuthNetworkTasks DiscoverAccounts completed 
+2026-12-03T15:31:34.670Z DATA OneAuthMigration MSATokenImport was not performed because no MSA account needed to be migrated 
+2026-12-03T16:04:13.632Z DATA SkyDriveBuildFlavor[main] Sweeping context does nothing in main build flavor 
+2026-12-03T16:04:14.050Z DATA RampManager Initialize ramps called with 367 ramps, 7 device level experiments, ecsConfigTags:  
+2026-12-03T16:04:14.603Z DATA com.microsoft.skydrive.SkyDriveApplication initializeRampSettings complete with proof = 500 
+2026-12-03T16:04:14.610Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T16:04:14.613Z DATA OneDSUtils PrivacyGuard is not enabled 
+2026-12-03T16:04:14.614Z DATA OneDSUtils Sanitizer enabled: true 
+2026-12-03T16:04:14.628Z DATA OneDSCacheClear OneDS cache clearance is not needed or disabled by ramp 
+2026-12-03T16:04:14.661Z DATA RampManager getAllRampsState took 7ms 
+2026-12-03T16:04:14.955Z DATA uo.f Oneauth AAD ramp state is set and locked to true for remainder of this session 
+2026-12-03T16:04:14.955Z DATA OneAuth Set configuration in SkyDriveApplication#attachBaseContext 
+2026-12-03T16:04:14.956Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T16:04:15.001Z DATA OneDriveCore Found library lib/arm64-v8a/libMicrosoft.AugLoop.Client.Jni.so in APK 
+2026-12-03T16:04:15.001Z DATA OneDriveCore Found library lib/arm64-v8a/libOneAuth.so in APK 
+2026-12-03T16:04:15.001Z DATA OneDriveCore Found library lib/arm64-v8a/libPdfControl.so in APK 
+2026-12-03T16:04:15.001Z DATA OneDriveCore Found library lib/arm64-v8a/libQt.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libandroidx.graphics.path.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libc++_shared.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libcore.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libdatastore_shared_counter.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libfmt.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libgoogle_breakpad.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libimage_processing_util_jni.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libmaesdk.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libmip_unified.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libmlkitcommonpipeline.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libpcre2-8.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libpdf_mip.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so in APK 
+2026-12-03T16:04:15.002Z DATA OneDriveCore Found library lib/arm64-v8a/libpugixml.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/librhash.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/libsqlite3.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/libsurface_util_jni.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/libtensorflowlite_jni_gms_client.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/libvroom.so in APK 
+2026-12-03T16:04:15.003Z DATA OneDriveCore Found library lib/arm64-v8a/libxml2.so in APK 
+2026-12-03T16:04:15.287Z W OneDriveCore Library libcrypto.so not found in APK 
+2026-12-03T16:04:15.287Z W OneDriveCore Library libssl.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5Core.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5AndroidExtras.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5Network.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5Sql.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5Xml.so not found in APK 
+2026-12-03T16:04:15.288Z W OneDriveCore Library libQt5Concurrent.so not found in APK 
+2026-12-03T16:04:15.734Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpApplication (uses asio) (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpapplicationmanager.cpp:17) 
+2026-12-03T16:04:15.735Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface IApplication has been started (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:103) 
+2026-12-03T16:04:15.736Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Performing time-extensive initialization (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:100) 
+2026-12-03T16:04:15.737Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Setting max thread count to 16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:26) 
+2026-12-03T16:04:15.738Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpThreadPool with max thread count:  16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:28) 
+2026-12-03T16:04:15.739Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Initializing XPCryptographicHash using rhash with fileHashBufferSizeInKB= 0 (/Users/runner/work/1/s/CrossPlatform/Qt/cryptographic/xpcryptographichash.cpp:17) 
+2026-12-03T16:04:15.758Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening database  /data/user/0/com.microsoft.skydrive/files/QTMetadata.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5226) 
+2026-12-03T16:04:15.793Z V WifiAvailableJob Scheduling a WifiAvailableJob job. 
+2026-12-03T16:04:15.807Z DATA SingularEventTracker SingularEventTracker: stashed wasPersonalSignedIn=false 
+2026-12-03T16:04:15.880Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface ICU dlopen failed:  dlopen failed: library "libicu.so" not found (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/collation/sqlitetextcomparecollation.cpp:163) 
+2026-12-03T16:04:15.881Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T16:04:15.895Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Current DB version is  270 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5998) 
+2026-12-03T16:04:15.897Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Log the database file info (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:169) 
+2026-12-03T16:04:15.900Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db size: 1167360 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T16:04:15.902Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-wal size: 0 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T16:04:15.903Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-shm size: 32768 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T16:04:15.935Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T16:04:15.954Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T16:04:15.975Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T16:04:15.989Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface onAppLaunch: updates records:  0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/telemetry/fullsynceventtracker.cpp:42) 
+2026-12-03T16:04:15.991Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening offline database  /data/user/0/com.microsoft.skydrive/files/OfflineSelection.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlinedatabase.cpp:81) 
+2026-12-03T16:04:16.006Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T16:04:16.008Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface OfflineSelectionDatabaseStorage loading all explicit offline items from the metadata database (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlineselectiondatabasestorage.cpp:51) 
+2026-12-03T16:04:16.013Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:168) 
+2026-12-03T16:04:16.015Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:176) 
+2026-12-03T16:04:16.018Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Reset SP Lists Comments on Launch (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:146) 
+2026-12-03T16:04:16.026Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:152) 
+2026-12-03T16:04:16.027Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:162) 
+2026-12-03T16:04:16.032Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface cleanOrphanedCacheAsyncIfNecessary has the settings to run cleanup false (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/streamcache/streamcache.cpp:679) 
+2026-12-03T16:04:16.561Z DATA com.microsoft.skydrive.SkyDriveApplication onCreate - Importance: 400 [BACKGROUND INIT] 
+2026-12-03T16:04:16.574Z DATA OneAuth Init oneauth in SkyDriveApplication start - Skip adal secret key setup 
+2026-12-03T16:04:16.610Z DATA InstallReferrerProcessor processGooglePlayInstallReferrer exited early: install referrer ramp or oneauth ramps disabled or referrer already processed. 
+2026-12-03T16:04:16.623Z DATA XiaomiPreinstallUtils checkIsPreinstalled =  
+2026-12-03T16:04:16.624Z DATA uo.f InitOneAuthPreReqs 
+2026-12-03T16:04:16.651Z DATA RampManager getAllRampsState took 4ms 
+2026-12-03T16:04:16.660Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T16:04:16.663Z DATA PartnerAttributionProvider Provided account isn't a personal account 
+2026-12-03T16:04:16.673Z I SharedDeviceModeGuard Shared device mode guard initialized 
+2026-12-03T16:04:16.684Z DATA uo.f migrateADALCacheKey was skipped because it has already been performed 7751646995ms ago 
+2026-12-03T16:04:16.684Z DATA uo.f Oneauth MSA ramp state is set and locked to true for remainder of this session 
+2026-12-03T16:04:16.684Z DATA uo.f Initializing OneAuth TSL 
+2026-12-03T16:04:16.704Z DATA AppBootRecorder installedPackages: {com.microsoft.windowsintune.companyportal=NotInstalled, com.azure.authenticator=NotInstalled}  
+2026-12-03T16:04:16.704Z I AppBootRecorder startWaitingForActivity in foreground, started ColdActivity 
+2026-12-03T16:04:16.730Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T16:04:16.731Z DATA lv.a Build model matches: false 
+2026-12-03T16:04:16.755Z DATA OneAuthMigration Starting first discoverAccounts call to find accounts and make them known to OneAuth's stack 
+2026-12-03T16:04:16.767Z DATA uo.f OneAuth telemetry audienceType: Production 
+2026-12-03T16:04:16.795Z DATA RampManager getAllRampsState took 6ms 
+2026-12-03T16:04:16.799Z DATA uo.f Attempting to configure OneAuth with flight ANDROID_BROKER_FOR_MSA to enable broker 
+2026-12-03T16:04:16.799Z DATA uo.f Attempting to configure OneAuth with flight REFRESH_TOKEN_ALLOWED_WITH_BROKER to enable client as fallback from broker refreshes 
+2026-12-03T16:04:16.799Z DATA uo.f OneAuth configuration with MSA Broker ramp: true 
+2026-12-03T16:04:16.799Z DATA uo.f OneAuth redirectURI : msauth://com.microsoft.skydrive/gSoqzhbCjkyvI%2Fl7kC7IdG7KbPU%3D 
+2026-12-03T16:04:16.819Z DATA uo.f OneAuth setFlightValues succeeded 
+2026-12-03T16:04:16.977Z DATA uo.f OneAuth configured without errors 
+2026-12-03T16:04:16.988Z DATA uo.f Configuration of OneAuth (not including migration, etc.) took 231 ms 
+2026-12-03T16:04:17.014Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T16:04:17.018Z DATA SamsungMigrationUpsellJob checkIfJobIsValid called() 
+2026-12-03T16:04:17.020Z E SamsungAuthUtils Could not get MigrationState response - Unknown state java.lang.IllegalArgumentException: Unknown authority com.samsung.android.scloud.app.ui.datamigrator.linkcontext 
+2026-12-03T16:04:17.022Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T16:04:17.022Z I SamsungMigrationUpsellJob Samsung migration info doesn't exist or isn't supported 
+2026-12-03T16:04:17.023Z DATA SamsungMigrationUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T16:04:17.035Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T16:04:17.035Z DATA MeridianUpsellJob isEnabled: false, timesShown: 0, allAppsSetUp: false, areNotificationsEnabled, true, isChannelEnabled: true 
+2026-12-03T16:04:17.035Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T16:04:17.036Z DATA MeridianUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T16:04:17.057Z DATA com.microsoft.authorization.cloudaccounts.c Read ServiceConnections list from preferences: 0 
+2026-12-03T16:04:17.057Z DATA com.microsoft.authorization.cloudaccounts.c Read hidden cloud account IDs list from preferences: 0 
+2026-12-03T16:04:17.077Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: accountIds count=0 (from AccountManager) 
+2026-12-03T16:04:17.080Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: driveSelection is null 
+2026-12-03T16:04:17.085Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface DrivesProvider::deleteContent deletes all drives (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/providers/drivesprovider.cpp:509) 
+2026-12-03T16:04:17.098Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: result=0 
+2026-12-03T16:04:17.102Z DATA AccountCleanupJob numRowsDeleted=0 
+2026-12-03T16:04:17.102Z I dp.i cleanUpAccountsCache 
+2026-12-03T16:04:17.222Z E SharedDeviceModeManager Could not determine device mode, treating device as not shared 
+2026-12-03T16:04:17.224Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T16:04:17.245Z E SharedDeviceModeManager Device mode still unknown; keeping pending data-removal demands 
+2026-12-03T16:04:17.266Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T16:04:17.269Z I FileUploadUtils isSupportedAutoUploadAccountAvailable returned false because no supported account found. 
+2026-12-03T16:04:17.314Z E SamsungAccountManagerUtils Package name not found 
+2026-12-03T16:04:17.317Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T16:04:17.384Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.localmoj.notifications.LocalMojSystemBroadcastsReceiver 
+2026-12-03T16:04:17.397Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.receiver.BootAtStartupReceiver 
+2026-12-03T16:04:17.410Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.upload.SdCardMountReceiver 
+2026-12-03T16:04:17.413Z I AppBootRecorder isAppInForeground for packageName: com.microsoft.skydrive 
+2026-12-03T16:04:17.415Z I AppBootRecorder isAppInForeground found processName: com.microsoft.skydrive 
+2026-12-03T16:04:17.416Z I AppBootRecorder importance: 400 
+2026-12-03T16:04:17.416Z I AppBootRecorder importanceReasonCode: 0 
+2026-12-03T16:04:17.416Z I AppBootRecorder importanceReasonPid: 0 
+2026-12-03T16:04:17.416Z I AppBootRecorder importanceReasonComponent: null 
+2026-12-03T16:04:17.416Z I AppBootRecorder AppBootDetectForeground found in background 
+2026-12-03T16:04:17.417Z I AppBootRecorder startWaitingForWarmActivity in background, waiting for WarmActivity 
+2026-12-03T16:04:21.086Z DATA OneAuthNetworkTasks DiscoverAccounts returned with result0 and with accountnull time (ms): 4097 
+2026-12-03T16:04:21.086Z DATA OneAuthNetworkTasks DiscoverAccounts completed 
+2026-12-03T16:04:21.115Z DATA OneAuthMigration MSATokenImport was not performed because no MSA account needed to be migrated 
+2026-12-03T16:06:19.355Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Merge wal to database. before merge: 0 after merge: 0 first db action on: 1796313855 now: 1796313979 time to merge: 0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/databaseidle.cpp:116) 
+2026-12-03T17:05:33.148Z DATA SkyDriveBuildFlavor[main] Sweeping context does nothing in main build flavor 
+2026-12-03T17:05:33.281Z DATA RampManager Initialize ramps called with 367 ramps, 7 device level experiments, ecsConfigTags:  
+2026-12-03T17:05:33.430Z DATA com.microsoft.skydrive.SkyDriveApplication initializeRampSettings complete with proof = 500 
+2026-12-03T17:05:33.431Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T17:05:33.433Z DATA OneDSUtils PrivacyGuard is not enabled 
+2026-12-03T17:05:33.433Z DATA OneDSUtils Sanitizer enabled: true 
+2026-12-03T17:05:33.436Z DATA OneDSCacheClear OneDS cache clearance is not needed or disabled by ramp 
+2026-12-03T17:05:33.448Z DATA RampManager getAllRampsState took 1ms 
+2026-12-03T17:05:33.546Z DATA uo.f Oneauth AAD ramp state is set and locked to true for remainder of this session 
+2026-12-03T17:05:33.546Z DATA OneAuth Set configuration in SkyDriveApplication#attachBaseContext 
+2026-12-03T17:05:33.546Z DATA OneDSUtils OneDS mitigation checks passed 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libMicrosoft.AugLoop.Client.Jni.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libOneAuth.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libPdfControl.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libQt.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libandroidx.graphics.path.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libc++_shared.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libcore.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libdatastore_shared_counter.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libfmt.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libgoogle_breakpad.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libimage_processing_util_jni.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libmaesdk.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libmip_unified.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libmlkitcommonpipeline.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libpcre2-8.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libpdf_mip.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libpugixml.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/librhash.so in APK 
+2026-12-03T17:05:33.560Z DATA OneDriveCore Found library lib/arm64-v8a/libsqlite3.so in APK 
+2026-12-03T17:05:33.561Z DATA OneDriveCore Found library lib/arm64-v8a/libsurface_util_jni.so in APK 
+2026-12-03T17:05:33.561Z DATA OneDriveCore Found library lib/arm64-v8a/libtensorflowlite_jni_gms_client.so in APK 
+2026-12-03T17:05:33.561Z DATA OneDriveCore Found library lib/arm64-v8a/libvroom.so in APK 
+2026-12-03T17:05:33.561Z DATA OneDriveCore Found library lib/arm64-v8a/libxml2.so in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libcrypto.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libssl.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5Core.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5AndroidExtras.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5Network.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5Sql.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5Xml.so not found in APK 
+2026-12-03T17:05:33.625Z W OneDriveCore Library libQt5Concurrent.so not found in APK 
+2026-12-03T17:05:33.656Z DATA com.microsoft.odsp.c0 Ramps updated from ECS with config Ids: P-X-1739917-2-13,P-X-1721673-2-9,P-X-1721686-1-15,P-X-1755518-2-13,P-X-1733176-2-19,P-X-1733285-2-21,P-X-1755517-2-11,P-X-1648312-2-15,P-X-1642189-2-17,P-X-1648310-1-9,P-X-1642188-1-11,P-X-1733286-1-11,P-X-1655899-1-9,P-X-1630726-1-17,P-X-1663977-2-17,P-X-1663958-2-13,P-X-1733177-1-11,P-X-1655136-2-15,P-X-1655134-1-9,P-X-1639829-1-17,P-X-1525914-2-9,P-X-1581884-2-15,P-X-1565046-2-19,P-X-1581888-1-15,P-X-1628474-1-9,P-X-1572207-1-21,P-X-1565047-3-23,P-X-1572204-2-21,P-X-1436762-2-21,P-X-1423885-2-13,P-X-117895-3-8,P-X-1451741-1-13,P-X-1468383-2-6,P-X-1460779-1-5,P-X-1238051-2-11,P-X-1259385-1-15,P-X-1259386-1-13,P-X-1222816-2-21,P-X-1231093-2-17,P-X-1233407-2-11,P-X-1206111-2-16,P-X-1223875-2-25,P-X-1169916-2-11,P-X-1125913-2-19,P-X-1045952-2-17,P-X-1146526-2-7,P-X-1134108-2-9,P-X-1119288-1-11,P-X-1130789-2-7,P-X-1053341-2-5,P-E-1815422-C1-6,P-E-2104869-C1-6,P-E-2104861-T2-8,P-E-2088363-T3-8,P-E-1925621-2-9,P-E-1900257-T3-6,P-E-1906442-2-9,P-E-1894855-2-8,P-E-1898569-C1-7,P-E-1894849-2-8,P-E-1829780-C1-10,P-E-1854661-2-11,P-E-1854659-2-10,P-E-1854937-T2-6,P-E-1858395-C1-7,P-E-1854934-T2-7,P-E-1843995-2-10,P-E-1829896-T2-7,P-E-1843990-T2-9,P-E-1829768-2-13,P-E-1834580-C1-8,P-E-1834570-2-8,P-E-1830812-T2-8,P-E-1830867-C1-6,P-E-1834573-C1-7,P-E-1834557-2-7,P-E-1826486-2-10,P-E-1808379-2-10,P-E-1812967-2-10,P-E-1828889-2-12,P-E-1807613-2-10,P-E-1828883-C1-6,P-E-1812963-2-9,P-E-1825057-2-9,P-E-1824336-2-10,P-E-1813450-C1-8,P-E-1794613-C1-8,P-E-1789397-C1-5,P-E-1755882-T2-6,P-E-1089456-A3-3,P-E-1058744-C1-5,P-E-1055178-C1-4,P-E-1037212-A1-3,P-E-1036373-C1-6,P-E-1045064-A1-3,P-E-1036377-T2-6,P-E-1015527-3-10,P-E-1007363-3-6,P-E-81629-A1-4,P-E-88162-T2-8,P-E-70567-A1-4,P-E-81628-C1-4,P-E-73542-A2-11,P-E-73962-A2-3,P-E-63863-A3-6,P-E-39342-T2-9,P-E-61170-A1-4,P-E-60907-A3-13,P-E-60908-A1-8,P-E-54519-2-6,P-E-49225-C1-4,P-E-48510-C1-5,P-E-46988-C1-3,P-E-43242-C1-6,P-E-38638-C1-3,P-E-37635-C1-4,P-E-26698-2-7,P-E-26646-2-5,P-E-25301-C1-6,P-E-24859-2-3,P-E-24979-C1-5,P-E-22703-C1-4,P-E-23106-C1-5,P-E-22553-2-5,P-E-20764-2-4,P-R-2085205-1-6,P-R-2076692-2-2,P-R-2075321-1-9,P-R-2063785-1-3,P-R-2063791-1-3,P-R-2064743-C1-1,P-R-2064741-2-1,P-R-2055515-1-7,P-R-2048002-2-2,P-R-2008570-2-2,P-R-2008569-2-2,P-R-2008544-2-2,P-R-2004639-1-9,P-R-1900260-1-7,P-R-1917204-1-8,P-R-1937742-1-6,P-R-1925139-1-9,P-R-1929048-1-7,P-R-1917181-1-9,P-R-1924955-1-7,P-R-1915852-1-6,P-R-1914044-1-6,P-R-1912395-2-2,P-R-1912373-2-2,P-R-1908366-1-7,P-R-1898590-1-10,P-R-1906619-1-7,P-R-1904628-1-6,P-R-1888298-1-8,P-R-1895496-1-8,P-R-1887598-1-10,P-R-1888297-1-9,P-R-1884917-1-6,P-R-1882066-1-8,P-R-1881122-1-7,P-R-1880912-1-6,P-R-1871470-1-6,P-R-1867142-1-8,P-R-1875027-2-2,P-R-1874962-1-7,P-R-1873155-1-7,P-R-1873149-2-2,P-R-1872130-2-1,P-R-1871344-1-9,P-R-1871073-1-6,P-R-1866431-1-7,P-R-1865161-2-2,P-R-1865039-1-8,P-R-1860422-1-9,P-R-1860085-2-2,P-R-1855571-1-8,P-R-1856064-1-6,P-R-1853129-1-8,P-R-1850346-1-6,P-R-1848281-1-9,P-R-1847155-1-7,P-R-1847153-1-7,P-R-1846537-1-7,P-R-1846023-1-7,P-R-1840805-1-9,P-R-1839813-1-8,P-R-1833942-1-8,P-R-1833937-1-8,P-R-1835043-1-7,P-R-1834181-1-7,P-R-1833621-1-7,P-R-1831163-1-7,P-R-1828693-1-8,P-R-1827562-1-8,P-R-1826860-1-7,P-R-1825873-1-6,P-R-1825878-1-7,P-R-1822163-1-6,P-R-1820318-1-2,P-R-1820419-1-2,P-R-1820416-1-2,P-R-1820409-1-2,P-R-1820404-1-2,P-R-1820397-1-2,P-R-1820395-1-2,P-R-1820390-1-2,P-R-1820373-1-2,P-R-1820330-1-2,P-R-1820329-1-2,P-R-1820327-2-1,P-R-1820319-1-2,P-R-1820317-1-2,P-R-1820316-1-2,P-R-1820312-1-2,P-R-1820310-1-2,P-R-1820308-1-2,P-R-1820294-2-2,P-R-1819441-2-1,P-R-1819437-1-2,P-R-1819029-1-6,P-R-1817988-1-7,P-R-1818917-1-6,P-R-1817818-1-6,P-R-1817560-1-7,P-R-1816422-1-7,P-R-1816326-1-7,P-R-1815761-1-9,P-R-1815581-1-6,P-R-1814606-1-5,P-R-1812805-1-7,P-R-1813663-1-5,P-R-1812503-1-5,P-R-1812497-1-5,P-R-1812495-1-10,P-R-1812287-1-5,P-R-1810125-1-6,P-R-1809881-1-8,P-R-1807836-1-9,P-R-1807330-1-6,P-R-1790625-1-6,P-R-1800335-1-6,P-R-1800693-1-6,P-R-1798685-1-7,P-R-1796502-1-7,P-R-1796364-1-6,P-R-1794554-1-8,P-R-1790391-1-6,P-R-1790526-1-6,P-R-1785185-1-7,P-R-1778554-1-5,P-R-1786724-1-4,P-R-1786722-1-6,P-R-1781276-1-8,P-R-1781467-1-7,P-R-1780874-1-6,P-R-1777972-1-6,P-R-1777479-1-7,P-R-1773920-1-8,P-R-1776729-1-9,P-R-1772151-1-4,P-R-1776420-1-5,P-R-1774729-1-8,P-R-1774579-1-6,P-R-1774655-1-6,P-R-1774580-1-6,P-R-1773051-1-5,P-R-1771764-1-6,P-R-1771128-1-6,P-R-1770470-1-8,P-R-1769554-1-7,P-R-1766240-1-7,P-R-1765789-1-7,P-R-1764042-1-5,P-R-1764039-1-5,P-R-1764606-1-8,P-R-1764415-1-5,P-R-1764314-1-6,P-R-1762588-1-6,P-R-1761940-1-6,P-R-1762374-2-17,P-R-1761888-1-7,P-R-1761926-1-7,P-R-1756705-1-5,P-R-1756699-1-5,P-R-1755565-1-6,P-R-1751825-1-6,P-R-1749334-1-4,P-R-1738388-1-6,P-R-1625060-1-8,P-R-1735188-1-9,P-R-1734447-1-6,P-R-1732820-1-6,P-R-1726750-1-7,P-R-1724655-1-9,P-R-1721825-1-12,P-R-1721242-1-5,P-R-1713396-1-8,P-R-1711519-1-8,P-R-1709204-1-7,P-R-1704307-1-9,P-R-1691266-1-8,P-R-1692747-1-5,P-R-1678948-1-8,P-R-1644699-1-7,P-R-1655395-1-9,P-R-1654520-1-6,P-R-1651024-1-6,P-R-1650850-1-8,P-R-1644153-1-5,P-R-1641351-1-6,P-R-1638620-1-6,P-R-1635589-1-5,P-R-1632082-1-6,P-R-1633248-1-7,P-R-1631210-1-6,P-R-1631165-1-3,P-R-1630748-1-10,P-R-1623018-1-3,P-R-1626234-1-7,P-R-1625959-1-7,P-R-1621559-1-7,P-R-1619105-1-7,P-R-1620265-1-8,P-R-1619750-1-7,P-R-1615580-1-5,P-R-1609419-1-9,P-R-1608964-1-11,P-R-1607159-1-7,P-R-1605050-1-9,P-R-1603346-1-9,P-R-1602907-1-6,P-R-1597243-1-8,P-R-1584258-1-6,P-R-1588048-1-5,P-R-1587268-1-7,P-R-1585709-1-11,P-R-1585482-1-6,P-R-1577526-1-7,P-R-1577006-1-6,P-R-1576454-1-7,P-R-1572590-1-7,P-R-1571618-1-7,P-R-1564199-1-9,P-R-1562100-1-6,P-R-1560597-1-5,P-R-1557234-1-5,P-R-1550628-1-7,P-R-1550017-1-7,P-R-1546288-1-9,P-R-1534803-1-5,P-R-1527529-1-5,P-R-1476305-1-3,P-R-1471347-1-11,P-R-1467124-1-7,P-R-1466814-1-10,P-R-1464052-1-8,P-R-1433526-1-8,P-R-1448276-1-5,P-R-1464233-1-6,P-R-1448282-1-7,P-R-1439399-1-12,P-R-1438684-1-7,P-R-1437414-1-7,P-R-1425826-1-6,P-R-1415791-1-6,P-R-1380514-1-7,P-R-1301308-1-12,P-R-1293722-1-9,P-R-1290782-1-11,P-R-1265983-1-12,P-R-1288714-1-7,P-R-1279499-1-4,P-R-1276762-1-3,P-R-1272534-1-8,P-R-1271671-1-8,P-R-1269005-1-8,P-R-1265489-2-8,P-R-1265490-2-10,P-R-1263795-1-5,P-R-1263833-1-3,P-R-1262774-1-1,P-R-1259198-1-6,P-R-1259154-1-10,P-R-1259062-1-5,P-R-1259064-1-10,P-R-1255521-1-2,P-R-1255308-1-7,P-R-1253045-1-5,P-R-1253047-1-6,P-R-1252688-1-9,P-R-1249459-1-5,P-R-1248984-2-8,P-R-1247034-1-3,P-R-1245594-2-4,P-R-1244044-1-5,P-R-1243744-1-9,P-R-1240900-2-7,P-R-1240173-1-6,P-R-1240174-1-5,P-R-1239405-1-3,P-R-1232716-2-7,P-R-1231815-2-5,P-R-1229590-1-6,P-R-1229585-1-6,P-R-1229767-1-2,P-R-1229555-1-4,P-R-1227719-1-7,P-R-1226347-1-6,P-R-1226190-1-7,P-R-1224351-1-4,P-R-1186993-1-3,P-R-1174335-1-7,P-R-1176093-2-3,P-R-1174180-1-5,P-R-1166445-1-6,P-R-1159554-1-7,P-R-1159558-1-7,P-R-1159555-1-7,P-R-1159557-1-7,P-R-1159551-1-7,P-R-1159553-1-7,P-R-1152144-1-3,P-R-1145365-1-7,P-R-1150175-1-7,P-R-1145367-1-5,P-R-1148458-1-6,P-R-1136526-1-5,P-R-1133453-1-7,P-R-1132368-1-6,P-R-1128449-1-11,P-R-1126285-1-6,P-R-1119315-1-5,P-R-1125790-1-3,P-R-1125133-1-8,P-R-1119534-2-8,P-R-1118042-1-4,P-R-1118041-1-5,P-R-1118096-1-7,P-R-1116003-1-5,P-R-1115996-1-7,P-R-1115799-1-5,P-R-1115798-1-6,P-R-1115796-1-6,P-R-1107926-1-7,P-R-89584-1-8,P-R-1098441-1-1,P-R-1096197-1-7,P-R-1094486-1-11,P-R-1091904-1-3,P-R-1084369-1-4,P-R-1084856-1-6,P-R-1082263-1-6,P-R-1081102-1-5,P-R-1080984-1-6,P-R-1081421-1-5,P-R-1081403-1-8,P-R-1078436-1-6,P-R-1076550-1-4,P-R-1074649-1-7,P-R-1073456-1-3,P-R-1067174-1-5,P-R-1069719-1-5,P-R-1069984-1-2,P-R-1067660-1-7,P-R-1066457-1-12,P-R-1064631-1-3,P-R-1064628-1-4,P-R-1064119-1-5,P-R-1064117-1-6,P-R-1063207-1-3,P-R-1062214-1-2,P-R-1061752-1-11,P-R-1059232-1-7,P-R-1058852-1-2,P-R-1055259-1-20,P-R-1056993-1-7,P-R-1056147-1-8,P-R-1056141-1-2,P-R-1055560-1-6,P-R-1053346-1-1,P-R-1050931-1-3,P-R-1048268-1-6,P-R-1047536-1-6,P-R-1046014-1-6,P-R-1045984-1-2,P-R-1037228-1-16,P-R-1040857-1-2,P-R-1040634-1-6,P-R-1038389-1-5,P-R-1028331-1-11,P-R-1035869-1-9,P-R-1034159-1-9,P-R-1030721-1-6,P-R-1027858-1-4,P-R-1026486-1-11,P-R-1026166-1-6,P-R-1024069-1-7,P-R-1021654-1-5,P-R-1021646-1-2,P-R-1019772-1-8,P-R-1019108-1-7,P-R-1017372-1-6,P-R-1017156-1-2,P-R-1015310-1-2,P-R-1015297-1-2,P-R-1015296-1-2,P-R-1013003-1-6,P-R-1011201-1-10,P-R-1007575-1-5,P-R-1006555-1-5,P-R-1005911-1-2,P-R-1005910-1-2,P-R-1004576-1-5,P-R-1002142-1-11,P-R-1003203-1-4,P-R-1003155-1-2,P-R-117800-1-6,P-R-116863-1-12,P-R-111688-1-7,P-R-110407-1-7,P-R-108081-1-8,P-R-99838-1-2,P-R-98119-1-2,P-R-97668-1-4,P-R-97244-1-2,P-R-96384-1-3,P-R-94175-1-6,P-R-90947-1-5,P-R-90616-1-2,P-R-89741-1-3,P-R-89266-1-2,P-R-89245-1-11,P-R-88175-1-5,P-R-87109-1-2,P-R-84485-1-2,P-R-84111-1-6,P-R-83815-1-3,P-R-82703-1-6,P-R-60453-1-16,P-R-81842-1-2,P-R-79708-1-3,P-R-79041-1-19,P-R-78704-1-7,P-R-78708-1-2,P-R-78703-1-2,P-R-78410-1-3,P-R-77649-1-3,P-R-73354-1-3,P-R-73353-1-2,P-R-72821-1-3,P-R-70129-1-4,P-R-65108-1-20,P-R-67117-2-17,P-R-65565-1-10,P-R-66972-1-2,P-R-66821-1-2,P-R-65561-1-4,P-R-65248-1-4,P-R-64127-1-4,P-R-63344-1-4,P-R-63038-1-3,P-R-62092-1-6,P-R-61513-1-8,P-R-53554-1-8,P-R-50238-1-2,P-R-49501-1-37,P-R-45578-1-2,P-R-42291-1-18,P-R-40260-1-2,P-R-28873-1-6,P-R-27968-1-5,P-R-27962-1-5,P-R-27511-1-12,P-D-2100983-1-2,P-D-2102025-1-3,P-D-2090931-1-3,P-D-2071034-1-5,P-D-2068729-1-5,P-D-2051773-1-3,P-D-2051776-1-3,P-D-2050762-1-8,P-D-2049362-1-4,P-D-1951713-1-6,P-D-1927653-1-3,P-D-1927655-1-3,P-D-1917842-1-3,P-D-1881814-1-3,P-D-1855641-1-2,P-D-1847649-1-2,P-D-1471208-1-1,P-D-118364-1-1,P-D-118363-1-1,P-D-18630-1-258,j50fg774:5030059,j1bij215:999069,0g32g101:998810,h6j6j131:993929,g1ef3317:992192,7g008568:983423,he64i817:983216,eghbc535:982984,i80bf488:982330,g1id4146:980750,adb8i678:980749,5b00e661:979973,a4j4e335:978825,6538f124:978824,9ci76907:971802,b8g49361:971801,614ci117:964099,b50c2592:918305,3532f552:918286,04h53527:866446,974ic454:855130,j01f7183:854616,62jbg802:836025,8ia48829:836007,dc297643:834385,842d6170:830191,h75gd552:802914,40g6d467:800551,8bea5948:703952,gfgi3310:702203,catherinetreatment2:700745,fb0c3691:675354,0faeg544:667399,d915b166:663956,d3eaj597:649497,493hf392:594802,6a342747:577373,cgcig280:576562,g6g11131:575511,7e087607:569794,ah3ah445:556880,926c1810:535331,ia68f145:530001,gaaje184:516949,pdfextractmergeexperimenttreatment:455883,hce74261:455257,h9d5f734:452048,8de28492:441371,bea58758:440257,d1jbf928:299322,pe1815422c1:1523169,pe2104869c1:1528655,pe21048612:1528651,pe20883633:1531357,pe19002573:1448454,pe1898569c1:1374229,pe18549372:1246091,pe1858395c1:1250197,pe18549342:1237448,pe18298962:1217659,pe18439902:1212326,pe18308122:1211058,pe1830867c1:1209609,pe1828883c1:1170348,pe1813450c1:1455136,pe1794613c1:1147795,pe1789397c1:1119885,pe17558822:1100242,pe1858400c1:1448148,pe18134592:1448145,pe18298942:1217850 
+2026-12-03T17:05:33.662Z DATA com.microsoft.odsp.c0 Removing cached ramps not found on the backend 
+2026-12-03T17:05:33.793Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpApplication (uses asio) (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpapplicationmanager.cpp:17) 
+2026-12-03T17:05:33.794Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface IApplication has been started (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:103) 
+2026-12-03T17:05:33.794Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Performing time-extensive initialization (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/onedrivelib.cpp:100) 
+2026-12-03T17:05:33.795Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Setting max thread count to 16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:26) 
+2026-12-03T17:05:33.795Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Creating XpThreadPool with max thread count:  16 (/Users/runner/work/1/s/CrossPlatform/Qt/concurrency/xpconcurrent.cpp:28) 
+2026-12-03T17:05:33.795Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Initializing XPCryptographicHash using rhash with fileHashBufferSizeInKB= 0 (/Users/runner/work/1/s/CrossPlatform/Qt/cryptographic/xpcryptographichash.cpp:17) 
+2026-12-03T17:05:33.801Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening database  /data/user/0/com.microsoft.skydrive/files/QTMetadata.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5226) 
+2026-12-03T17:05:33.815Z V WifiAvailableJob Scheduling a WifiAvailableJob job. 
+2026-12-03T17:05:33.817Z DATA SingularEventTracker SingularEventTracker: stashed wasPersonalSignedIn=false 
+2026-12-03T17:05:33.884Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface ICU dlopen failed:  dlopen failed: library "libicu.so" not found (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/collation/sqlitetextcomparecollation.cpp:163) 
+2026-12-03T17:05:33.884Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T17:05:33.891Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Current DB version is  270 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/metadatadatabase.cpp:5998) 
+2026-12-03T17:05:33.893Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Log the database file info (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:169) 
+2026-12-03T17:05:33.894Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db size: 1167360 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T17:05:33.894Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-wal size: 0 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T17:05:33.894Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface File: /data/user/0/com.microsoft.skydrive/files/QTMetadata.db-shm size: 32768 bytes permission: 384 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/metadatadatabaseutils.cpp:174) 
+2026-12-03T17:05:33.900Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T17:05:33.906Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T17:05:33.912Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T17:05:33.919Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface onAppLaunch: updates records:  0 (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/telemetry/fullsynceventtracker.cpp:42) 
+2026-12-03T17:05:33.920Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Opening offline database  /data/user/0/com.microsoft.skydrive/files/OfflineSelection.db (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlinedatabase.cpp:81) 
+2026-12-03T17:05:33.926Z W com.microsoft.odsp.crossplatform.core.LogWriterInterface TEXT_COMPARE collation registered with NOCASE fallback (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/database/sqlconnection/dep/sqlite3pp/sqlite3ppsqlconnection.cpp:182) 
+2026-12-03T17:05:33.927Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface OfflineSelectionDatabaseStorage loading all explicit offline items from the metadata database (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/offline/offlineselectiondatabasestorage.cpp:51) 
+2026-12-03T17:05:33.928Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:168) 
+2026-12-03T17:05:33.929Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/commentdbhelper.cpp:176) 
+2026-12-03T17:05:33.929Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Reset SP Lists Comments on Launch (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:146) 
+2026-12-03T17:05:33.931Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Deleted  0  comments (cLocalStatus = cAddingToServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:152) 
+2026-12-03T17:05:33.932Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface Updated  0  comments (cLocalStatus = cDeletingFromServer or cFailedToDeleteFromServer) on launch. (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/dbhelpers/listscommentsdbhelper.cpp:162) 
+2026-12-03T17:05:33.933Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface cleanOrphanedCacheAsyncIfNecessary has the settings to run cleanup false (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/streamcache/streamcache.cpp:679) 
+2026-12-03T17:05:34.009Z DATA com.microsoft.skydrive.SkyDriveApplication onCreate - Importance: 125 [BACKGROUND INIT] 
+2026-12-03T17:05:34.013Z DATA OneAuth Init oneauth in SkyDriveApplication start - Skip adal secret key setup 
+2026-12-03T17:05:34.027Z DATA InstallReferrerProcessor processGooglePlayInstallReferrer exited early: install referrer ramp or oneauth ramps disabled or referrer already processed. 
+2026-12-03T17:05:34.032Z DATA XiaomiPreinstallUtils checkIsPreinstalled =  
+2026-12-03T17:05:34.033Z DATA RampManager getAllRampsState took 0ms 
+2026-12-03T17:05:34.034Z DATA uo.f InitOneAuthPreReqs 
+2026-12-03T17:05:34.041Z DATA RampManager getAllRampsState took 0ms 
+2026-12-03T17:05:34.042Z DATA PartnerAttributionProvider Provided account isn't a personal account 
+2026-12-03T17:05:34.048Z I SharedDeviceModeGuard Shared device mode guard initialized 
+2026-12-03T17:05:34.062Z DATA AppBootRecorder installedPackages: {com.microsoft.windowsintune.companyportal=NotInstalled, com.azure.authenticator=NotInstalled}  
+2026-12-03T17:05:34.062Z I AppBootRecorder startWaitingForActivity in foreground, started ColdActivity 
+2026-12-03T17:05:34.074Z DATA lv.a Build model matches: false 
+2026-12-03T17:05:34.077Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T17:05:34.079Z DATA uo.f migrateADALCacheKey was skipped because it has already been performed 7755324390ms ago 
+2026-12-03T17:05:34.079Z DATA uo.f Oneauth MSA ramp state is set and locked to true for remainder of this session 
+2026-12-03T17:05:34.079Z DATA uo.f Initializing OneAuth TSL 
+2026-12-03T17:05:34.099Z DATA OneAuthMigration Starting first discoverAccounts call to find accounts and make them known to OneAuth's stack 
+2026-12-03T17:05:34.109Z DATA uo.f OneAuth telemetry audienceType: Production 
+2026-12-03T17:05:34.118Z DATA RampManager getAllRampsState took 2ms 
+2026-12-03T17:05:34.120Z DATA uo.f Attempting to configure OneAuth with flight ANDROID_BROKER_FOR_MSA to enable broker 
+2026-12-03T17:05:34.120Z DATA uo.f Attempting to configure OneAuth with flight REFRESH_TOKEN_ALLOWED_WITH_BROKER to enable client as fallback from broker refreshes 
+2026-12-03T17:05:34.121Z DATA uo.f OneAuth configuration with MSA Broker ramp: true 
+2026-12-03T17:05:34.121Z DATA uo.f OneAuth redirectURI : msauth://com.microsoft.skydrive/gSoqzhbCjkyvI%2Fl7kC7IdG7KbPU%3D 
+2026-12-03T17:05:34.132Z DATA uo.f OneAuth setFlightValues succeeded 
+2026-12-03T17:05:34.183Z DATA uo.f OneAuth configured without errors 
+2026-12-03T17:05:34.188Z DATA uo.f Configuration of OneAuth (not including migration, etc.) took 88 ms 
+2026-12-03T17:05:34.201Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T17:05:34.203Z DATA SamsungMigrationUpsellJob checkIfJobIsValid called() 
+2026-12-03T17:05:34.204Z E SamsungAuthUtils Could not get MigrationState response - Unknown state java.lang.IllegalArgumentException: Unknown authority com.samsung.android.scloud.app.ui.datamigrator.linkcontext 
+2026-12-03T17:05:34.205Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T17:05:34.205Z I SamsungMigrationUpsellJob Samsung migration info doesn't exist or isn't supported 
+2026-12-03T17:05:34.205Z DATA SamsungMigrationUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T17:05:34.214Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T17:05:34.214Z DATA MeridianUpsellJob isEnabled: false, timesShown: 0, allAppsSetUp: false, areNotificationsEnabled, true, isChannelEnabled: true 
+2026-12-03T17:05:34.214Z DATA MeridianActivity isMeridianEnabled: false, isSamsungDevice: false, mockSamsungPreInstalled: false 
+2026-12-03T17:05:34.215Z DATA MeridianUpsellJob Job is not scheduled, no need to cancel it 
+2026-12-03T17:05:34.226Z DATA com.microsoft.authorization.cloudaccounts.c Read ServiceConnections list from preferences: 0 
+2026-12-03T17:05:34.227Z DATA com.microsoft.authorization.cloudaccounts.c Read hidden cloud account IDs list from preferences: 0 
+2026-12-03T17:05:34.232Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: accountIds count=0 (from AccountManager) 
+2026-12-03T17:05:34.232Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: driveSelection is null 
+2026-12-03T17:05:34.235Z I com.microsoft.odsp.crossplatform.core.LogWriterInterface DrivesProvider::deleteContent deletes all drives (/Users/runner/work/1/s/CrossPlatform/OneDriveCore/providers/drivesprovider.cpp:509) 
+2026-12-03T17:05:34.238Z DATA com.microsoft.skydrive.content.MetadataContentProvider delete NOT_CURRENT_USER: result=0 
+2026-12-03T17:05:34.239Z DATA AccountCleanupJob numRowsDeleted=0 
+2026-12-03T17:05:34.239Z I dp.i cleanUpAccountsCache 
+2026-12-03T17:05:34.254Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T17:05:34.255Z I FileUploadUtils isSupportedAutoUploadAccountAvailable returned false because no supported account found. 
+2026-12-03T17:05:34.262Z E SamsungAccountManagerUtils Package name not found 
+2026-12-03T17:05:34.263Z DATA SamsungAuthUtils retrieved SA-MSA migration status =ODUninitialized 
+2026-12-03T17:05:34.274Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.localmoj.notifications.LocalMojSystemBroadcastsReceiver 
+2026-12-03T17:05:34.276Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.receiver.BootAtStartupReceiver 
+2026-12-03T17:05:34.276Z DATA PIPLFREActivity setBroadcastReceiverEnabledSettingBasedOnPIPLStatus: 1, cls: com.microsoft.skydrive.upload.SdCardMountReceiver 
+2026-12-03T17:05:34.277Z I AppBootRecorder isAppInForeground for packageName: com.microsoft.skydrive 
+2026-12-03T17:05:34.278Z I AppBootRecorder isAppInForeground found processName: com.microsoft.skydrive 
+2026-12-03T17:05:34.278Z I AppBootRecorder importance: 125 
+2026-12-03T17:05:34.278Z I AppBootRecorder importanceReasonCode: 1 
+2026-12-03T17:05:34.278Z I AppBootRecorder importanceReasonPid: 7336 
+2026-12-03T17:05:34.278Z I AppBootRecorder importanceReasonComponent: ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.content.StorageAccessProvider} 
+2026-12-03T17:05:34.278Z I AppBootRecorder AppBootDetectForeground found in background 
+2026-12-03T17:05:34.280Z I AppBootRecorder startWaitingForWarmActivity in background, waiting for WarmActivity 
+2026-12-03T17:05:34.363Z E SharedDeviceModeManager Could not determine device mode, treating device as not shared 
+2026-12-03T17:05:34.364Z DATA OneDrivePrivacyDelegate (Q) QoS RequiredServiceData null null true 
+2026-12-03T17:05:34.365Z E SharedDeviceModeManager Device mode still unknown; keeping pending data-removal demands 
+2026-12-03T17:05:35.627Z DATA OneAuthNetworkTasks DiscoverAccounts returned with result0 and with accountnull time (ms): 1439 
+2026-12-03T17:05:35.627Z DATA OneAuthNetworkTasks DiscoverAccounts completed 
+2026-12-03T17:05:35.643Z DATA OneAuthMigration MSATokenImport was not performed because no MSA account needed to be migrated 
