@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>সাইফুরের দৈনিক হিসাব</title>
+<style>
+:root{--green:#0f766e;--green2:#115e59;--bg:#f3f7f6;--ink:#172b29;--muted:#647571;--line:#dce7e4;--white:#fff;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+header{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;padding:22px 16px 18px}
+.wrap{max-width:900px;margin:auto;padding:0 14px}h1{font-size:23px;margin:0 0 4px}header p{margin:0;color:#d4eeea;font-size:13px}
+main{padding:16px 0 36px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px;box-shadow:0 2px 8px #153e3510}
+.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:20px;margin-top:5px;overflow-wrap:anywhere}
+.panel{margin-bottom:13px}.panel h2{font-size:17px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}
+label{font-size:12px;color:#52645f}input,select,textarea{width:100%;border:1px solid #cbd9d5;border-radius:10px;padding:11px;background:#fff;color:var(--ink);font:inherit;font-size:14px;min-width:0}
+textarea{min-height:66px;resize:vertical}
+button{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-size:14px;font-weight:650;cursor:pointer}
+.primary{background:var(--green);color:#fff}.secondary{background:#e6f2ef;color:#145b54}.danger{background:#fff0ee;color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.toolbar .field{flex:1;min-width:130px}
+.entry{border-top:1px solid var(--line);padding:12px 0;display:flex;gap:10px;align-items:flex-start}.entry:first-child{border-top:0}
+.dot{width:9px;height:9px;border-radius:50%;margin-top:7px;flex:none;background:var(--green)}.entry-main{flex:1;min-width:0}.entry-title{font-weight:700;font-size:14px}.entry-meta{font-size:12px;color:var(--muted);margin-top:3px}.amount{font-weight:750;white-space:nowrap;font-size:14px}.plus{color:#087443}.minus{color:#b42318}
+.entry-buttons{display:flex;gap:5px;margin-top:6px}.entry-buttons button{padding:5px 8px;font-size:11px}
+.person{padding:11px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.person:first-child{border-top:0}
+.person small{display:block;color:var(--muted);margin-top:3px}.person-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.person-actions button{padding:6px 9px;font-size:11px}.trash-entry{border-top:1px solid var(--line);padding:11px 0;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.trash-entry:first-child{border-top:0}.trash-entry small{display:block;color:var(--muted);margin-top:3px}.trash-actions{display:flex;gap:5px;flex-wrap:wrap}.trash-actions button{padding:6px 8px;font-size:11px}.empty{text-align:center;color:var(--muted);padding:22px 8px;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:8px}
+@media(min-width:650px){.stats{grid-template-columns:repeat(4,1fr)}}
+@media print{body{background:#fff}.no-print,header .hint,.entry-buttons,footer{display:none!important}.wrap{max-width:none;padding:0}.panel,.stat{box-shadow:none;break-inside:avoid}.stats{grid-template-columns:repeat(4,1fr)}header{background:#fff;color:#000;padding:0 0 12px}header p{color:#333}main{padding:10px 0}.entry{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>📒 সাইফুরের দৈনিক হিসাব</h1><p>আপনার প্রতিদিনের আয়, খরচ ও দেনা-পাওনার ব্যক্তিগত খাতা</p></div></header>
+<main class="wrap">
+<section class="stats">
+ <div class="stat"><small>মোট আয়</small><strong id="incomeTotal">৳০</strong></div>
+ <div class="stat"><small>মোট খরচ</small><strong id="expenseTotal">৳০</strong></div>
+ <div class="stat"><small>আপনি পাবেন</small><strong id="receivableTotal">৳০</strong></div>
+ <div class="stat"><small>আপনাকে দিতে হবে</small><strong id="payableTotal">৳০</strong></div>
+</section>
+<section class="panel no-print">
+<h2 id="formHeading">নতুন হিসাব যোগ করুন</h2>
+<form id="entryForm">
+<div class="grid">
+ <div class="field"><label for="type">হিসাবের ধরন</label><select id="type" required>
+ <option value="income">আয়</option><option value="expense">খরচ</option><option value="borrow">ধার নিয়েছি</option><option value="lend">ধার দিয়েছি</option><option value="repay">ধার ফেরত দিয়েছি</option><option value="collect">আমার ধার ফেরত পেয়েছি</option></select></div>
+ <div class="field"><label for="date">তারিখ</label><input id="date" type="date" required></div>
+ <div class="field"><label for="person">ব্যক্তির নাম (দেনা-পাওনার ক্ষেত্রে)</label><input id="person" placeholder="যেমন: করিম মিয়া"></div>
+ <div class="field"><label for="amount">টাকার পরিমাণ</label><input id="amount" type="number" min="0.01" step="0.01" placeholder="০.০০" required></div>
+ <div class="field full"><label for="note">বিবরণ / মন্তব্য</label><textarea id="note" placeholder="কী কারণে টাকা লেনদেন হলো?"></textarea></div>
+</div>
+<div class="actions"><button class="primary" type="submit" id="saveBtn">হিসাব সংরক্ষণ করুন</button><button class="secondary" type="button" id="cancelEdit" hidden>এডিট বাতিল</button></div>
+</form>
+</section>
+<section class="panel no-print">
+<h2>হিসাব খুঁজুন</h2><div class="toolbar">
+ <div class="field"><label for="search">নাম বা বিবরণ</label><input id="search" placeholder="খুঁজুন..."></div>
+ <div class="field"><label for="from">শুরুর তারিখ</label><input id="from" type="date"></div>
+ <div class="field"><label for="to">শেষ তারিখ</label><input id="to" type="date"></div>
+ <div class="field"><label for="currency">মুদ্রা</label><select id="currency"><option value="BDT">বাংলাদেশি টাকা (৳)</option><option value="SAR">সৌদি রিয়াল (ر.س)</option></select></div>
+</div>
+<div class="actions"><button class="secondary" id="clearFilters" type="button">ফিল্টার মুছুন</button><button class="secondary" id="printBtn" type="button">PDF / প্রিন্ট</button></div>
+</section>
+<section class="panel">
+<h2>লেনদেনের তালিকা</h2><div id="entries"><div class="empty">এখনো কোনো হিসাব যোগ করা হয়নি।</div></div>
+</section>
+<section class="panel">
+<h2>ব্যক্তিভিত্তিক দেনা-পাওনা</h2><div id="people"><div class="empty">দেনা-পাওনার হিসাব যোগ করলে এখানে দেখা যাবে।</div></div>
+</section>
+<section class="panel">
+<h2>♻️ রিসাইকেল বিন</h2><p style="font-size:12px;color:#647571;margin-top:-5px">মুছে ফেলা হিসাব ৩০ দিন এখানে থাকবে। এরপর স্বয়ংক্রিয়ভাবে স্থায়ীভাবে মুছে যাবে।</p><div id="trashEntries"><div class="empty">রিসাইকেল বিন খালি।</div></div><div class="actions no-print"><button class="danger" id="emptyTrashBtn" type="button">রিসাইকেল বিন খালি করুন</button></div>
+</section>
+<section class="panel no-print">
+<h2>ডেটা ব্যাকআপ ও নিরাপত্তা</h2>
+<p style="font-size:13px;color:#52645f;margin-top:-4px">আপনার হিসাব এই ডিভাইসের ব্রাউজারে সংরক্ষিত থাকবে। ফোন/ব্রাউজারের ডেটা মুছে গেলে হিসাব হারাতে পারে—নিয়মিত ব্যাকআপ রাখুন।</p>
+<div class="actions"><button class="secondary" id="exportBtn">ব্যাকআপ ডাউনলোড</button><button class="secondary" id="importBtn">ব্যাকআপ ফিরিয়ে আনুন</button><input id="importFile" type="file" accept="application/json" hidden><button class="danger" id="deleteAllBtn">সব হিসাব মুছুন</button></div>
+</section>
+<footer>সাইফুরের দৈনিক হিসাব · আপনার তথ্য আপনার ডিভাইসেই থাকে</footer>
+</main>
+<script>
+const KEY='saifur_daily_accounts_v1', TRASH_KEY='saifur_daily_accounts_trash_v1';
+let records=JSON.parse(localStorage.getItem(KEY)||'[]'), trash=JSON.parse(localStorage.getItem(TRASH_KEY)||'[]'), editing=null;
+const THIRTY_DAYS=30*24*60*60*1000;
+function cleanExpiredTrash(){const cutoff=Date.now()-THIRTY_DAYS;trash=trash.filter(x=>Number(x.deletedAt||0)>cutoff);localStorage.setItem(TRASH_KEY,JSON.stringify(trash))}
+cleanExpiredTrash();
+const $=id=>document.getElementById(id);
+const today=()=>{let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+$('date').value=today();
+const labels={income:'আয়',expense:'খরচ',borrow:'ধার নিয়েছি',lend:'ধার দিয়েছি',repay:'ধার ফেরত দিয়েছি',collect:'ধার ফেরত পেয়েছি'};
+function currency(){return $('currency').value}
+function money(n){let c=currency();return (c==='SAR'?'ر.س ':'৳')+Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function save(){localStorage.setItem(KEY,JSON.stringify(records));localStorage.setItem(TRASH_KEY,JSON.stringify(trash));render()}
+function moveToTrash(items,description){const now=Date.now();items.forEach(r=>trash.push({...r,deletedAt:now,trashDescription:description||''}));}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function cashDelta(r){return ({income:1,expense:-1,borrow:1,lend:-1,repay:-1,collect:1})[r.type]*r.amount}
+function render(){
+ let income=0,expense=0,recv=0,pay=0;
+ records.forEach(r=>{if(r.type==='income')income+=r.amount;if(r.type==='expense')expense+=r.amount;if(r.type==='lend')recv+=r.amount;if(r.type==='collect')recv-=r.amount;if(r.type==='borrow')pay+=r.amount;if(r.type==='repay')pay-=r.amount});
+ $('incomeTotal').textContent=money(income);$('expenseTotal').textContent=money(expense);$('receivableTotal').textContent=money(recv);$('payableTotal').textContent=money(pay);
+ const q=$('search').value.trim().toLowerCase(),from=$('from').value,to=$('to').value;
+ let shown=records.filter(r=>(!q||[r.person,r.note,labels[r.type]].join(' ').toLowerCase().includes(q))&&(!from||r.date>=from)&&(!to||r.date<=to)).sort((a,b)=>b.date.localeCompare(a.date)||b.created-a.created);
+ $('entries').innerHTML=shown.length?shown.map(r=>{let delta=cashDelta(r);return `<div class="entry"><span class="dot"></span><div class="entry-main"><div class="entry-title">${labels[r.type]}${r.person?' · '+escapeHtml(r.person):''}</div><div class="entry-meta">${escapeHtml(r.date)}${r.note?' · '+escapeHtml(r.note):''}</div><div class="entry-buttons no-print"><button class="secondary" onclick="editRecord('${r.id}')">এডিট</button><button class="danger" onclick="deleteRecord('${r.id}')">মুছুন</button></div></div><div class="amount ${delta>=0?'plus':'minus'}">${delta>=0?'+':'−'}${money(r.amount)}</div></div>`}).join(''):'<div class="empty">এই অনুসন্ধানে কোনো হিসাব পাওয়া যায়নি।</div>';
+ const map={};records.forEach(r=>{if(!r.person)return;map[r.person]??={recv:0,pay:0};if(r.type==='lend')map[r.person].recv+=r.amount;if(r.type==='collect')map[r.person].recv-=r.amount;if(r.type==='borrow')map[r.person].pay+=r.amount;if(r.type==='repay')map[r.person].pay-=r.amount});
+ let ppl=Object.entries(map).sort((a,b)=>a[0].localeCompare(b[0],'bn'));
+ $('people').innerHTML=ppl.length?ppl.map(([name,v])=>`<div class="person"><div><strong>${escapeHtml(name)}</strong><small>আপনি পাবেন: ${money(Math.max(0,v.recv))} · আপনি দেবেন: ${money(Math.max(0,v.pay))}</small></div><div class="person-actions"><strong>${v.recv>0?'পাবেন':v.pay>0?'দেবেন':'হিসাব সমান'}</strong><button class="danger" onclick="deleteCustomer('${encodeURIComponent(name)}')">নাম ও সব হিসাব মুছুন</button></div></div>`).join(''):'<div class="empty">দেনা-পাওনার হিসাব যোগ করলে এখানে দেখা যাবে না।</div>';
+ renderTrash();
+}
+$('entryForm').addEventListener('submit',e=>{e.preventDefault();let r={id:editing||String(Date.now())+Math.random(),type:$('type').value,date:$('date').value,person:$('person').value.trim(),amount:Number($('amount').value),note:$('note').value.trim(),created:Date.now()};if(!r.date||!Number.isFinite(r.amount)||r.amount<=0){alert('সঠিক তারিখ ও টাকার পরিমাণ দিন।');return}if(['borrow','lend','repay','collect'].includes(r.type)&&!r.person){alert('দেনা-পাওনার হিসাবের জন্য ব্যক্তির নাম লিখুন।');return}if(editing){records=records.map(x=>x.id===editing?r:x)}else records.push(r);resetForm();save()});
+function resetForm(){editing=null;$('entryForm').reset();$('date').value=today();$('formHeading').textContent='নতুন হিসাব যোগ করুন';$('saveBtn').textContent='হিসাব সংরক্ষণ করুন';$('cancelEdit').hidden=true}
+window.editRecord=id=>{let r=records.find(x=>x.id===id);if(!r)return;editing=id;$('type').value=r.type;$('date').value=r.date;$('person').value=r.person;$('amount').value=r.amount;$('note').value=r.note;$('formHeading').textContent='হিসাব পরিবর্তন করুন';$('saveBtn').textContent='পরিবর্তন সংরক্ষণ করুন';$('cancelEdit').hidden=false;window.scrollTo({top:0,behavior:'smooth'})};
+window.deleteRecord=id=>{let r=records.find(x=>x.id===id);if(r&&confirm('এই হিসাবটি রিসাইকেল বিনে পাঠাবেন? ৩০ দিনের মধ্যে ফিরিয়ে আনতে পারবেন।')){moveToTrash([r],'একটি হিসাব মুছে ফেলা হয়েছে');records=records.filter(x=>x.id!==id);if(editing===id)resetForm();save()}};
+window.deleteCustomer=encodedName=>{const name=decodeURIComponent(encodedName);const items=records.filter(r=>r.person===name);if(!items.length)return;if(confirm('গ্রাহক “'+name+'”-এর নামসহ মোট '+items.length+'টি হিসাব রিসাইকেল বিনে পাঠাবেন? ৩০ দিনের মধ্যে ফিরিয়ে আনতে পারবেন।')){moveToTrash(items,'গ্রাহকের নাম ও সব হিসাব মুছে ফেলা হয়েছে');records=records.filter(r=>r.person!==name);if(editing&&items.some(r=>r.id===editing))resetForm();save()}};
+function renderTrash(){cleanExpiredTrash();const sorted=[...trash].sort((a,b)=>(b.deletedAt||0)-(a.deletedAt||0));$('trashEntries').innerHTML=sorted.length?sorted.map(r=>{const remaining=Math.max(0,Math.ceil((THIRTY_DAYS-(Date.now()-(r.deletedAt||Date.now())))/86400000));return `<div class="trash-entry"><div><strong>${escapeHtml(labels[r.type]||'হিসাব')}${r.person?' · '+escapeHtml(r.person):''}</strong><small>${escapeHtml(r.date||'')} · ${money(r.amount)} · আর ${remaining} দিন থাকবে</small></div><div class="trash-actions no-print"><button class="secondary" onclick="restoreRecord('${r.id}')">ফিরিয়ে আনুন</button><button class="danger" onclick="permanentlyDelete('${r.id}')">স্থায়ীভাবে মুছুন</button></div></div>`}).join(''):'<div class="empty">রিসাইকেল বিন খালি।</div>'; $('emptyTrashBtn').disabled=!trash.length}
+window.restoreRecord=id=>{const r=trash.find(x=>x.id===id);if(!r)return;if(records.some(x=>x.id===id)){alert('এই হিসাবটি ইতিমধ্যে মূল তালিকায় আছে।');return}const restored={...r};delete restored.deletedAt;delete restored.trashDescription;records.push(restored);trash=trash.filter(x=>x.id!==id);save();alert('হিসাবটি ফিরিয়ে আনা হয়েছে।')};
+window.permanentlyDelete=id=>{if(confirm('এই হিসাবটি স্থায়ীভাবে মুছে ফেলবেন? আর ফিরিয়ে আনা যাবে না।')){trash=trash.filter(x=>x.id!==id);save()}};
+$('emptyTrashBtn').onclick=()=>{if(trash.length&&confirm('রিসাইকেল বিনের সব হিসাব স্থায়ীভাবে মুছে ফেলবেন? আর ফিরিয়ে আনা যাবে না।')){trash=[];save()}};
+$('cancelEdit').onclick=resetForm;
+['search','from','to','currency'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+$('clearFilters').onclick=()=>{$('search').value='';$('from').value='';$('to').value='';render()};
+$('printBtn').onclick=()=>window.print();
+$('exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify({app:'সাইফুরের দৈনিক হিসাব',version:2,records,trash},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='saifurer-hishab-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!Array.isArray(data.records))throw Error();if(confirm('বর্তমান হিসাবের সঙ্গে ব্যাকআপের হিসাব ও রিসাইকেল বিনের তথ্য যোগ করবেন?')){let ids=new Set(records.map(x=>x.id));records.push(...data.records.filter(x=>!ids.has(x.id)));let trashIds=new Set(trash.map(x=>x.id));if(Array.isArray(data.trash))trash.push(...data.trash.filter(x=>!trashIds.has(x.id)));cleanExpiredTrash();save();alert('ব্যাকআপের হিসাব যোগ হয়েছে।')} }catch(err){alert('এই ব্যাকআপ ফাইলটি সঠিক নয়।')}e.target.value=''};
+$('deleteAllBtn').onclick=()=>{if(confirm('সতর্কতা: সব হিসাব স্থায়ীভাবে মুছে যাবে। আগে ব্যাকআপ রেখেছেন?')){if(confirm('নিশ্চিতভাবে সব হিসাব মুছবেন?')){records=[];save();resetForm()}}};
+render();
+</script>
+</body></html>
